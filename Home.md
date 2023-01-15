@@ -15,6 +15,8 @@
 * [Database Design](https://en.wikibooks.org/wiki/Database_Design/Printable_version)
 
 * [SQL](https://en.wikipedia.org/wiki/SQL)
+  - [Data definition language](https://en.wikipedia.org/wiki/Data_definition_language)
+  - [Data manipulation language](https://en.wikipedia.org/wiki/Data_manipulation_language)
 
 * [Hand on experience with SQL](https://www.w3schools.com/sql/)
 
