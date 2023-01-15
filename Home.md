@@ -16,7 +16,7 @@
 
 * [Hand on experience with SQL](https://www.w3schools.com/sql/)
 
-* [Object Relational Mapping](https://en.wikipedia.org/wiki/Object%E2%80%93relational_mapping) **`Used in real life work via JPA`**
+* [Object Relational Mapping](https://en.wikipedia.org/wiki/Object%E2%80%93relational_mapping) **`Used in real life work via`** [**`JPA`**](https://en.wikibooks.org/wiki/Java_Persistence/What_is_JPA%3F)
 
 If you're a computer science undergraduate, no worries mate 😇 and be open always. Just follow the given [curriculum](https://en.wikipedia.org/wiki/Curriculum) via accredited [professors](https://en.wikipedia.org/wiki/Professor) in a [LEGAL university](https://en.wikipedia.org/wiki/University) which is controlled via a [Government](https://en.wikipedia.org/wiki/Government) worldwide and do their given lab-exercise besides following-up with their fellow [teaching assistants](https://en.wikipedia.org/wiki/Teaching_assistant)
 
