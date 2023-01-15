@@ -8,19 +8,7 @@
 
 # References:
 
-* [Database](https://en.wikipedia.org/wiki/Database)
-
-* [Relational Database Management Systems](https://en.wikipedia.org/wiki/Relational_database)
-
-* [Database Design](https://en.wikibooks.org/wiki/Database_Design/Printable_version)
-  - [ERD](https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model)
-  - [ERD mapping to schema](https://en.wikipedia.org/wiki/Conceptual_schema)
-
-* [SQL](https://en.wikipedia.org/wiki/SQL)
-  - [Schema translation into SQL scripts AKA `Database Skeleton`](https://en.wikipedia.org/wiki/Data_definition_language)
-  - [Data manipulation language](https://en.wikipedia.org/wiki/Data_manipulation_language)
-
-* [Hand on experience with SQL](https://www.w3schools.com/sql/)
+* [Relational Database Management System](https://en.wikibooks.org/wiki/Database_Design/Printable_version)
 
 * [Object Relational Mapping](https://en.wikipedia.org/wiki/Object%E2%80%93relational_mapping) **`Used in real life work via`** [**`JPA`**](https://en.wikibooks.org/wiki/Java_Persistence/What_is_JPA%3F)
 
