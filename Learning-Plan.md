@@ -15,3 +15,13 @@ Happy learning 😉
     - [Tutorial 5](https://en.wikipedia.org/wiki/Database#Application)
 
 * Lesson 2
+  - What is a relational database?
+    - [Tutorial 1](https://en.wikipedia.org/wiki/Relational_database#History)
+    - [Tutorial 2](https://en.wikipedia.org/wiki/Relational_database#Relational_model)
+    - [Tutorial 3](https://en.wikipedia.org/wiki/Relational_database#Keys)
+    - [Tutorial 4](https://en.wikipedia.org/wiki/Relational_database#Terminology)
+    - [Tutorial 5](https://en.wikipedia.org/wiki/Relational_database#Relations_or_tables)
+    - [Tutorial 6](https://en.wikipedia.org/wiki/Relational_database#Relational_operations)
+    - [Tutorial 7](https://en.wikipedia.org/wiki/Relational_database#RDBMS)
+
+* Lesson 3
