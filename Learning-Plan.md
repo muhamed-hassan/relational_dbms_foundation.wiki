@@ -45,6 +45,7 @@ Happy learning 😉
       - [Tutorial 1](https://en.wikibooks.org/wiki/Database_Design/Printable_version#SQL_Data_Manipulation_Language)
       - [Tutorial 2](https://en.wikibooks.org/wiki/Database_Design/Printable_version#SELECT_Statement)
       - [Tutorial 3](https://en.wikibooks.org/wiki/Database_Design/Printable_version#Joining_Tables)
+      - [Tutorial 4](https://en.wikipedia.org/wiki/Join_(SQL))
       - [Exercise 1](https://en.wikibooks.org/wiki/Database_Design/Printable_version#Part_2_%E2%80%93_Create_the_Following_SQL_Statements)
       - [Exercise 2](https://en.wikibooks.org/wiki/Database_Design/Printable_version#Part_3_%E2%80%93_Insert,_Update,_Delete,_Indexes)
     - [Practice SQL](https://www.w3schools.com/sql/)
