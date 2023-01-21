@@ -6,6 +6,9 @@
 
 * [Foundation of Java Programming Language](https://github.com/muhamed-hassan/Foundation)
 
+* Discrete Mathematics
+  - [Set Theory](https://en.wikibooks.org/wiki/Discrete_Mathematics/Set_theory)
+
 ***
 
 # References:
