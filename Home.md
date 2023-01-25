@@ -1,13 +1,11 @@
-# Prerequisites:
+# Learning Plan:
 
-* [Self study](https://www.wikihow.com/Be-Self-Learning) and [Independence](https://www.wikihow.com/Be-Independent) 🖊 💪
-
-* [Data Structures and Algorithms Introduction](https://github.com/muhamed-hassan/ds_algo_intro)
-
-* [Foundation of Java Programming Language](https://github.com/muhamed-hassan/Foundation)
+* [Foundation of Data Structures and Algorithms in C++](https://github.com/muhamed-hassan/ds_algo_intro)
 
 * Discrete Mathematics
   - [Set Theory](https://en.wikibooks.org/wiki/Discrete_Mathematics/Set_theory)
+
+* [Relational Database Management System](https://github.com/muhamed-hassan/foundation_relational_dbms/wiki/Learning-Plan)
 
 ***
 
