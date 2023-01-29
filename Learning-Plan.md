@@ -52,4 +52,6 @@ Happy learning 😉
             ORDER BY fields
           ```
       - [Exercise](https://en.wikibooks.org/wiki/Database_Design/Printable_version#Part_2_%E2%80%93_Create_the_Following_SQL_Statements)
-    - [Practice SQL](https://www.w3schools.com/sql/)
+    - [Practice SQL](https://www.w3schools.com/sql/)  
+![image](https://user-images.githubusercontent.com/17825804/215310803-38ba3dd2-057f-4051-893a-c8c9c67c28de.png)
+
