@@ -51,6 +51,5 @@ Happy learning 😉
             WHERE  predicate
             ORDER BY fields
           ```
-      - [Exercise 1](https://en.wikibooks.org/wiki/Database_Design/Printable_version#Part_2_%E2%80%93_Create_the_Following_SQL_Statements)
-      - [Exercise 2](https://en.wikibooks.org/wiki/Database_Design/Printable_version#Part_3_%E2%80%93_Insert,_Update,_Delete,_Indexes)
+      - [Exercise](https://en.wikibooks.org/wiki/Database_Design/Printable_version#Part_2_%E2%80%93_Create_the_Following_SQL_Statements)
     - [Practice SQL](https://www.w3schools.com/sql/)
