@@ -42,8 +42,15 @@ Happy learning 😉
       - [SQL Lab with Solution](https://en.wikibooks.org/wiki/Database_Design/Printable_version#SQL_Lab_with_Solution)
       - [DDL Examples](https://en.wikibooks.org/wiki/Database_Design/Printable_version#Part_1_%E2%80%93_DDL)
     - [Data manipulation language](https://en.wikipedia.org/wiki/Data_manipulation_language)
-      - [Tutorial 1](https://en.wikibooks.org/wiki/Database_Design/Printable_version#SQL_Data_Manipulation_Language)
-      - [Tutorial 2](https://en.wikibooks.org/wiki/Database_Design/Printable_version#SELECT_Statement)
+      - [Overview over DML](https://en.wikibooks.org/wiki/Database_Design/Printable_version#SQL_Data_Manipulation_Language)
+      - [SELECT Statement](https://en.wikibooks.org/wiki/Database_Design/Printable_version#SELECT_Statement)
+        - Required form on this level:
+          ```
+          SELECT item(s)
+            FROM  table(s)
+            WHERE  predicate
+            ORDER BY fields
+          ```
       - [Exercise 1](https://en.wikibooks.org/wiki/Database_Design/Printable_version#Part_2_%E2%80%93_Create_the_Following_SQL_Statements)
       - [Exercise 2](https://en.wikibooks.org/wiki/Database_Design/Printable_version#Part_3_%E2%80%93_Insert,_Update,_Delete,_Indexes)
     - [Practice SQL](https://www.w3schools.com/sql/)
