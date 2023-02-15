@@ -1,7 +1,5 @@
 # Learning Plan:
 
-* [Foundation of Data Structures and Algorithms in C++](https://github.com/muhamed-hassan/ds_algo_intro)
-
 * Discrete Mathematics
   - [Set Theory](https://en.wikibooks.org/wiki/Discrete_Mathematics/Set_theory)
 
