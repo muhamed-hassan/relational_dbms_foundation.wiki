@@ -1,4 +1,4 @@
-# Learning Plan:
+# Curriculum:
 
 * Discrete Mathematics
   - [Set Theory](https://en.wikibooks.org/wiki/Discrete_Mathematics/Set_theory)
