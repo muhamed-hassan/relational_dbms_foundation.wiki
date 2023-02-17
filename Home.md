@@ -1,3 +1,7 @@
+![63ad82fab6081b2864da0905_what is rational data base](https://user-images.githubusercontent.com/17825804/219598975-100abafb-e7f6-44c3-a7c9-f1600f4bd00c.png)
+
+***
+
 # Curriculum:
 
 * Discrete Mathematics
