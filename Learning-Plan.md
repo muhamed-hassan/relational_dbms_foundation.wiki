@@ -72,6 +72,7 @@ Happy learning 😉
 * Lesson 4
   - [SQL](https://en.wikipedia.org/wiki/SQL)
     - [Schema translation into SQL scripts AKA `Database Skeleton` using DDL](https://en.wikipedia.org/wiki/Data_definition_language)
+      - [**MySQL** Data Types](https://github.com/muhamed-hassan/foundation_relational_dbms/wiki/MySQL-Data-Types)
       - [SQL Lab with Solution](https://en.wikibooks.org/wiki/Database_Design/Orders_and_Data)
       - [DDL Examples](https://en.wikibooks.org/wiki/Database_Design/Printable_version#Part_1_%E2%80%93_DDL)
     - [Data manipulation language](https://en.wikipedia.org/wiki/Data_manipulation_language)
