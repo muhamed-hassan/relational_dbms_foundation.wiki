@@ -54,6 +54,9 @@ Happy learning 😉
     - [Sample ERD Exercises](https://en.wikibooks.org/wiki/Database_Design/Printable_version#Sample_ERD_Exercises)
       - **`Study the entire chapter`**
       - ![image](https://user-images.githubusercontent.com/17825804/233823913-1ca25b01-4cb8-4013-b0fc-80ff91bf0528.png)
+    - [Mapping to schema of a company](https://github.com/muhamed-hassan/foundation_relational_dbms/wiki/Mapping-to-schema-of-a-company)
+      - Taken example from [**Fundamentals of Database Systems**](https://github.com/muhamed-hassan/foundation_relational_dbms/files/11302982/Fundamentals.of.Database.Systems.pdf) book
+      - Page 321 to 327
 
 * Lesson 4
   - [SQL](https://en.wikipedia.org/wiki/SQL)
