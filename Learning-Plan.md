@@ -1,5 +1,3 @@
-![fig7 2](https://user-images.githubusercontent.com/17825804/219599106-caf1e48f-06da-43c1-b5ba-35e789f99665.png)
-
 ![table-01](https://user-images.githubusercontent.com/17825804/219599143-b14d0538-438e-4f91-a36f-a6ba36a260cf.jpg)
 
 ![6-Table6-1](https://user-images.githubusercontent.com/17825804/219599190-2f9734ba-9c2a-45aa-98bf-4b0bf3442133.png)
@@ -52,6 +50,7 @@ Happy learning 😉
       - ![image](https://user-images.githubusercontent.com/17825804/233823875-7855d745-611b-41e6-a83c-eaba9f1a58dc.png)
     - [ERD of a university](https://github.com/muhamed-hassan/foundation_relational_dbms/wiki/ERD-of-a-university)
       - Taken example from [**Fundamentals of Database Systems**](https://github.com/muhamed-hassan/foundation_relational_dbms/files/11302982/Fundamentals.of.Database.Systems.pdf) book
+        - Page 123 to 125
     - [Sample ERD Exercises](https://en.wikibooks.org/wiki/Database_Design/Printable_version#Sample_ERD_Exercises)
       - **`Study the entire chapter`**
       - ![image](https://user-images.githubusercontent.com/17825804/233823913-1ca25b01-4cb8-4013-b0fc-80ff91bf0528.png)
