@@ -1,3 +1,20 @@
+### Design process in action:
+
+ERD => Schema => DDL SQL Script
+
+### Actions on the data AKA WRITE/READ:
+
+**DML as:**
+
+* WRITE: 
+  - insert
+  - update
+  - delete
+* READ
+  - select
+
+***
+
 Open lessons by order, then check the added links to start on.
 
 Happy learning 😉
