@@ -47,7 +47,7 @@ Happy learning 😉
   - [SQL](https://en.wikipedia.org/wiki/SQL)
     - [Schema translation into SQL scripts AKA `Database Skeleton`](https://en.wikipedia.org/wiki/Data_definition_language)
       - [Overview](https://en.wikibooks.org/wiki/Database_Design/Printable_version#SQL_Structured_Query_Language)
-      - [SQL Lab with Solution](https://en.wikibooks.org/wiki/Database_Design/Printable_version#SQL_Lab_with_Solution)
+      - [SQL Lab with Solution](https://en.wikibooks.org/wiki/Database_Design/Orders_and_Data)
       - [DDL Examples](https://en.wikibooks.org/wiki/Database_Design/Printable_version#Part_1_%E2%80%93_DDL)
     - [Data manipulation language](https://en.wikipedia.org/wiki/Data_manipulation_language)
       - [Overview over DML](https://en.wikibooks.org/wiki/Database_Design/Printable_version#SQL_Data_Manipulation_Language)      
