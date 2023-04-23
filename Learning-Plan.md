@@ -1,9 +1,3 @@
-![table-01](https://user-images.githubusercontent.com/17825804/219599143-b14d0538-438e-4f91-a36f-a6ba36a260cf.jpg)
-
-![6-Table6-1](https://user-images.githubusercontent.com/17825804/219599190-2f9734ba-9c2a-45aa-98bf-4b0bf3442133.png)
-
-***
-
 Open lessons by order, then check the added links to start on.
 
 Happy learning 😉
