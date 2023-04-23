@@ -44,6 +44,8 @@ Happy learning 😉
       - **`Study the highlighted points in red`**
       - ![image](https://user-images.githubusercontent.com/17825804/233823546-839cb23b-b986-496d-96c2-a5335dbf5cc8.png)
     - [ER Modeling](https://en.wikibooks.org/wiki/Database_Design/Printable_version#ER_Modeling)
+      - **`Study the entire chapter`**
+      - ![image](https://user-images.githubusercontent.com/17825804/233823711-a3942548-3921-4d54-a05f-02bb03738d5d.png)
     - [ERD mapping to schema](https://en.wikipedia.org/wiki/Conceptual_schema)
     - [University Registration Data Model Example](https://en.wikibooks.org/wiki/Database_Design/Printable_version#University_Registration_Data_Model_Example)
     - [Sample ERD Exercises](https://en.wikibooks.org/wiki/Database_Design/Printable_version#Sample_ERD_Exercises)
