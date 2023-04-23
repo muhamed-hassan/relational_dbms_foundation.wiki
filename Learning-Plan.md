@@ -55,19 +55,20 @@ Happy learning 😉
     - [ER Modeling](https://en.wikibooks.org/wiki/Database_Design/Printable_version#ER_Modeling)
       - **`Study the entire chapter`**
       - ![image](https://user-images.githubusercontent.com/17825804/233823711-a3942548-3921-4d54-a05f-02bb03738d5d.png)
+      - Examples:
+        - [University Registration Data Model](https://en.wikibooks.org/wiki/Database_Design/Printable_version#University_Registration_Data_Model_Example)
+          - **`Study the entire chapter`**
+          - ![image](https://user-images.githubusercontent.com/17825804/233823875-7855d745-611b-41e6-a83c-eaba9f1a58dc.png)
+        - [ERD of a university](https://github.com/muhamed-hassan/foundation_relational_dbms/wiki/ERD-of-a-university)
+          - Taken example from [**Fundamentals of Database Systems**](https://github.com/muhamed-hassan/foundation_relational_dbms/files/11302982/Fundamentals.of.Database.Systems.pdf) book
+          - Page 123 to 125
+      - [Exercises](https://en.wikibooks.org/wiki/Database_Design/Printable_version#Sample_ERD_Exercises)
+        - **`Study the entire chapter`**
+        - ![image](https://user-images.githubusercontent.com/17825804/233823913-1ca25b01-4cb8-4013-b0fc-80ff91bf0528.png)
     - [ERD mapping to schema](https://en.wikipedia.org/wiki/Conceptual_schema)
-    - [University Registration Data Model Example](https://en.wikibooks.org/wiki/Database_Design/Printable_version#University_Registration_Data_Model_Example)
-      - **`Study the entire chapter`**
-      - ![image](https://user-images.githubusercontent.com/17825804/233823875-7855d745-611b-41e6-a83c-eaba9f1a58dc.png)
-    - [ERD of a university](https://github.com/muhamed-hassan/foundation_relational_dbms/wiki/ERD-of-a-university)
-      - Taken example from [**Fundamentals of Database Systems**](https://github.com/muhamed-hassan/foundation_relational_dbms/files/11302982/Fundamentals.of.Database.Systems.pdf) book
-        - Page 123 to 125
-    - [Sample ERD Exercises](https://en.wikibooks.org/wiki/Database_Design/Printable_version#Sample_ERD_Exercises)
-      - **`Study the entire chapter`**
-      - ![image](https://user-images.githubusercontent.com/17825804/233823913-1ca25b01-4cb8-4013-b0fc-80ff91bf0528.png)
-    - [Mapping to schema of a company](https://github.com/muhamed-hassan/foundation_relational_dbms/wiki/Mapping-to-schema-of-a-company)
-      - Taken example from [**Fundamentals of Database Systems**](https://github.com/muhamed-hassan/foundation_relational_dbms/files/11302982/Fundamentals.of.Database.Systems.pdf) book
-      - Page 321 to 327
+      - [Mapping to schema of a company](https://github.com/muhamed-hassan/foundation_relational_dbms/wiki/Mapping-to-schema-of-a-company)
+        - Taken example from [**Fundamentals of Database Systems**](https://github.com/muhamed-hassan/foundation_relational_dbms/files/11302982/Fundamentals.of.Database.Systems.pdf) book
+        - Page 321 to 327
 
 * Lesson 4
   - [SQL](https://en.wikipedia.org/wiki/SQL)
