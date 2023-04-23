@@ -50,7 +50,9 @@ Happy learning 😉
       - [SQL Lab with Solution](https://en.wikibooks.org/wiki/Database_Design/Printable_version#SQL_Lab_with_Solution)
       - [DDL Examples](https://en.wikibooks.org/wiki/Database_Design/Printable_version#Part_1_%E2%80%93_DDL)
     - [Data manipulation language](https://en.wikipedia.org/wiki/Data_manipulation_language)
-      - [Overview over DML](https://en.wikibooks.org/wiki/Database_Design/Printable_version#SQL_Data_Manipulation_Language)
+      - [Overview over DML](https://en.wikibooks.org/wiki/Database_Design/Printable_version#SQL_Data_Manipulation_Language)      
+      - [Exercise](https://en.wikibooks.org/wiki/Database_Design/Printable_version#Part_2_%E2%80%93_Create_the_Following_SQL_Statements)
+    - Queries    
       - [SELECT Statement](https://en.wikibooks.org/wiki/Database_Design/Printable_version#SELECT_Statement)
         - Required form on this level:
           ```
@@ -59,7 +61,6 @@ Happy learning 😉
             WHERE  predicate
             ORDER BY fields
           ```
-      - [Exercise](https://en.wikibooks.org/wiki/Database_Design/Printable_version#Part_2_%E2%80%93_Create_the_Following_SQL_Statements)
     - [Practice SQL](https://www.w3schools.com/sql/)  
 ![image](https://user-images.githubusercontent.com/17825804/215310803-38ba3dd2-057f-4051-893a-c8c9c67c28de.png)
 
