@@ -50,6 +50,8 @@ Happy learning 😉
     - [University Registration Data Model Example](https://en.wikibooks.org/wiki/Database_Design/Printable_version#University_Registration_Data_Model_Example)
       - **`Study the entire chapter`**
       - ![image](https://user-images.githubusercontent.com/17825804/233823875-7855d745-611b-41e6-a83c-eaba9f1a58dc.png)
+    - [ERD of a university](https://github.com/muhamed-hassan/foundation_relational_dbms/wiki/ERD-of-a-university)
+      - Taken example from [**Fundamentals of Database Systems**](https://github.com/muhamed-hassan/foundation_relational_dbms/files/11302982/Fundamentals.of.Database.Systems.pdf) book
     - [Sample ERD Exercises](https://en.wikibooks.org/wiki/Database_Design/Printable_version#Sample_ERD_Exercises)
       - **`Study the entire chapter`**
       - ![image](https://user-images.githubusercontent.com/17825804/233823913-1ca25b01-4cb8-4013-b0fc-80ff91bf0528.png)
