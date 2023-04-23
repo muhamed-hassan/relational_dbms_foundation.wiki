@@ -55,6 +55,8 @@ Happy learning 😉
 * Lesson 4
   - [SQL](https://en.wikipedia.org/wiki/SQL)
     - [Schema translation into SQL scripts AKA `Database Skeleton` using DDL](https://en.wikipedia.org/wiki/Data_definition_language)
+      - **`Study the entire chapter`**
+        - ![image](https://user-images.githubusercontent.com/17825804/233826563-ad3f668d-c6b9-41e8-aa01-24fe08c24fcd.png)
       - [SQL Lab with Solution](https://en.wikibooks.org/wiki/Database_Design/Orders_and_Data)
       - [DDL Examples](https://en.wikibooks.org/wiki/Database_Design/Printable_version#Part_1_%E2%80%93_DDL)
     - [Data manipulation language](https://en.wikipedia.org/wiki/Data_manipulation_language)
