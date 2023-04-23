@@ -51,7 +51,6 @@ Happy learning 😉
       - [DDL Examples](https://en.wikibooks.org/wiki/Database_Design/Printable_version#Part_1_%E2%80%93_DDL)
     - [Data manipulation language](https://en.wikipedia.org/wiki/Data_manipulation_language)
       - [Overview over DML](https://en.wikibooks.org/wiki/Database_Design/Printable_version#SQL_Data_Manipulation_Language)      
-      - [Exercise](https://en.wikibooks.org/wiki/Database_Design/Printable_version#Part_2_%E2%80%93_Create_the_Following_SQL_Statements)
     - Queries    
       - [SELECT Statement](https://en.wikibooks.org/wiki/Database_Design/Printable_version#SELECT_Statement)
         - Required form on this level:
@@ -66,3 +65,4 @@ Happy learning 😉
         - [LEFT JOIN](https://www.w3schools.com/sql/sql_join_left.asp)
         - [RIGHT JOIN](https://www.w3schools.com/sql/sql_join_right.asp)
         - [FULL OUTER JOIN](https://www.w3schools.com/sql/sql_join_full.asp)
+    - [Exercises](https://en.wikibooks.org/wiki/Database_Design/Printable_version#Part_2_%E2%80%93_Create_the_Following_SQL_Statements)
