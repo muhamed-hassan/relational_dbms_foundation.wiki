@@ -35,13 +35,13 @@ Happy learning 😉
 * Lesson 3
   - [ERD](https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model) => Entity Relational Diagram
     - [The Relational Data Model](https://en.wikibooks.org/wiki/Database_Design/Printable_version#The_Relational_Data_Model)
-      - **`Study the entire chapter``*
+      - **`Study the entire chapter`**
       - ![image](https://user-images.githubusercontent.com/17825804/233823196-4e38271a-e60c-41c8-bd3f-9a8fcfb3d5ad.png)
     - [The Entity Relationship Data Model](https://en.wikibooks.org/wiki/Database_Design/Printable_version#The_Entity_Relationship_Data_Model)
-      - **`Study the entire chapter``*
+      - **`Study the entire chapter`**
       - ![image](https://user-images.githubusercontent.com/17825804/233823241-1f4a7265-7785-45ed-b8d7-b706aa1d1478.png)
     - [Integrity Rules and Constraints](https://en.wikibooks.org/wiki/Database_Design/Printable_version#Integrity_Rules_and_Constraints)
-      - **`Study the highlighted points in red``*
+      - **`Study the highlighted points in red`**
       - ![image](https://user-images.githubusercontent.com/17825804/233823546-839cb23b-b986-496d-96c2-a5335dbf5cc8.png)
     - [ER Modeling](https://en.wikibooks.org/wiki/Database_Design/Printable_version#ER_Modeling)
     - [ERD mapping to schema](https://en.wikipedia.org/wiki/Conceptual_schema)
