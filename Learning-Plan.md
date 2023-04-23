@@ -61,6 +61,11 @@ Happy learning 😉
             WHERE  predicate
             ORDER BY fields
           ```
+      - [Joins](https://www.w3schools.com/sql/sql_join.asp)
+        - [INNER JOIN](https://www.w3schools.com/sql/sql_join_inner.asp)
+        - [LEFT JOIN](https://www.w3schools.com/sql/sql_join_left.asp)
+        - [RIGHT JOIN](https://www.w3schools.com/sql/sql_join_right.asp)
+        - [FULL OUTER JOIN](https://www.w3schools.com/sql/sql_join_full.asp)
     - [Practice SQL](https://www.w3schools.com/sql/)  
 ![image](https://user-images.githubusercontent.com/17825804/215310803-38ba3dd2-057f-4051-893a-c8c9c67c28de.png)
 
