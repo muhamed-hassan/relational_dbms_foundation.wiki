@@ -23,4 +23,4 @@ If you're a computer science undergraduate, no worries mate 😇 and be open alw
 
 ***
 
-**Recommended tool 🔩 ⚙ 🗜** for getting hands-on-experience during reading is [`MySQL Server`](https://en.wikipedia.org/wiki/MySQL)
+**Tool 🔩 ⚙ 🗜** for getting hands-on-experience during reading is [`MySQL Server`](https://en.wikipedia.org/wiki/MySQL)
