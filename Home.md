@@ -13,6 +13,8 @@
 
 # References:
 
+* [Fundamentals of Database Systems](https://github.com/muhamed-hassan/foundation_relational_dbms/files/11302982/Fundamentals.of.Database.Systems.pdf)
+
 * [Relational Database Management System](https://en.wikibooks.org/wiki/Database_Design/Printable_version)
 
 * [Object Relational Mapping](https://en.wikipedia.org/wiki/Object%E2%80%93relational_mapping) 
