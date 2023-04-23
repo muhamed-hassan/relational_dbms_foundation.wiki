@@ -50,7 +50,10 @@ Happy learning 😉
       - [SQL Lab with Solution](https://en.wikibooks.org/wiki/Database_Design/Orders_and_Data)
       - [DDL Examples](https://en.wikibooks.org/wiki/Database_Design/Printable_version#Part_1_%E2%80%93_DDL)
     - [Data manipulation language](https://en.wikipedia.org/wiki/Data_manipulation_language)
-      - [Overview over DML](https://en.wikibooks.org/wiki/Database_Design/Printable_version#SQL_Data_Manipulation_Language)      
+      - [Overview over DML](https://en.wikibooks.org/wiki/Database_Design/Printable_version#SQL_Data_Manipulation_Language)   
+      - [INSERT INTO Statement](https://www.w3schools.com/sql/sql_insert.asp)   
+      - [UPDATE Statement](https://www.w3schools.com/sql/sql_update.asp)   
+      - [DELETE Statement](https://www.w3schools.com/sql/sql_delete.asp)   
       - Queries    
         - [SELECT Statement](https://en.wikibooks.org/wiki/Database_Design/Printable_version#SELECT_Statement)
           - Required form on this level:
