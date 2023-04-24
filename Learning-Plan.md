@@ -2,7 +2,7 @@
 
 ERD => Schema => DDL SQL Script
 
-### Actions on the data AKA WRITE/READ:
+### Actions on the [data](https://en.wikipedia.org/wiki/Data_(computer_science)) AKA WRITE/READ:
 
 **DML as:**
 
