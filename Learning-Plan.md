@@ -1,6 +1,6 @@
 ### Design process in action:
 
-ERD => Schema => DDL SQL Script
+ERD => Schema => DDL SQL Script AKA database skeleton that will hold data later
 
 ### Actions on the [data](https://en.wikipedia.org/wiki/Data_(computer_science)) AKA WRITE/READ:
 
