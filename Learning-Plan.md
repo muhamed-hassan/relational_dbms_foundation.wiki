@@ -96,3 +96,11 @@ Happy learning 😉
           - [RIGHT JOIN](https://www.w3schools.com/sql/sql_join_right.asp)
           - [FULL OUTER JOIN](https://www.w3schools.com/sql/sql_join_full.asp)
       - [Exercises](https://en.wikibooks.org/wiki/Database_Design/Printable_version#Part_2_%E2%80%93_Create_the_Following_SQL_Statements)
+
+* Lesson 5
+  - DDL
+    - [Mapping to schema of a company](https://github.com/muhamed-hassan/foundation_relational_dbms/wiki/Mapping-to-schema-of-a-company)
+    - [SQL Script](https://github.com/muhamed-hassan/foundation_relational_dbms/blob/master/scripts/ddl.sql)
+  - DML
+    - [SQL Script](https://github.com/muhamed-hassan/foundation_relational_dbms/blob/master/scripts/dml.sql)
+      - [SELECT query](https://github.com/muhamed-hassan/foundation_relational_dbms/blob/master/scripts/select-query.png) 
