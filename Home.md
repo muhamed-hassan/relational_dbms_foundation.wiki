@@ -27,7 +27,7 @@ If you're a computer science undergraduate, no worries mate 😇 and be open alw
 
 ***
 
-### Command-line_tool to interact locally with MySQL Server:
+### [Command-line_tool](https://en.wikipedia.org/wiki/MySQL#Command-line_interfaces) to interact with MySQL Server:
 
 ![image](https://user-images.githubusercontent.com/17825804/235357041-8c082100-d98c-4395-a076-45694847b7a6.png)
 
