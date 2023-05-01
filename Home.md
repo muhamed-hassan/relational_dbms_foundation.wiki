@@ -23,7 +23,9 @@ If you're a computer science undergraduate, no worries mate 😇 and be open alw
 
 ***
 
-**Tool 🔩 ⚙ 🗜** for getting hands-on-experience during reading is [`MySQL Server`](https://en.wikipedia.org/wiki/MySQL)
+### [`Tool 🔩 ⚙ 🗜`](https://dev.mysql.com/downloads/mysql/) for getting hands-on-experience during reading is [`MySQL Server`](https://en.wikipedia.org/wiki/MySQL)
+
+![image](https://user-images.githubusercontent.com/17825804/235414690-79f60828-3ed2-4c7f-883c-a60742024749.png)
 
 ***
 
