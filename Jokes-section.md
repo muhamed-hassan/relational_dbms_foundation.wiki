@@ -1,6 +1,6 @@
 # Big-data joke:
 
-A [paranormal](https://en.wikipedia.org/wiki/Paranormal) phenomena of information technology era that says data grows in an [infinite](https://en.wikipedia.org/wiki/Infinity) manner within data lake that costs infinite amount of spent money on infinite data storage on a [finite](https://en.wikipedia.org/wiki/Finite_set) space on [earth](https://en.wikipedia.org/wiki/Earth) 🤪 🥳 🤓 🤡 💩 😱.
+A [paranormal](https://en.wikipedia.org/wiki/Paranormal) phenomena of information technology era that says [data](https://en.wikipedia.org/wiki/Data_(computer_science)) grows in an [infinite](https://en.wikipedia.org/wiki/Infinity) manner within data lake that costs infinite amount of spent money on infinite data storage on a [finite](https://en.wikipedia.org/wiki/Finite_set) space on [earth](https://en.wikipedia.org/wiki/Earth) 🤪 🥳 🤓 🤡 💩 😱.
 
 **`FYI/FYA:`** collected data is measured in advance based on scientific factors to know the cost of hardware under purchasing NOT based on the butt-holes of those [tribes](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents).
 
