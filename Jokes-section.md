@@ -24,3 +24,6 @@ Does it make a sense to save the same amount of data regarding a dead person com
 ![mapreduce](https://github.com/muhamed-hassan/foundation_relational_dbms/assets/17825804/ab95de81-23c7-4250-96cc-85f60bee4507)
 
 ![Apache_Hive_logo svg](https://github.com/muhamed-hassan/foundation_relational_dbms/assets/17825804/13fee001-6b74-4cad-9c19-0dcaa3443cb5)
+
+![Apache_Pig_Logo svg](https://github.com/muhamed-hassan/foundation_relational_dbms/assets/17825804/3d42ca89-c6d0-4080-9f9f-63b93bd95241)
+
