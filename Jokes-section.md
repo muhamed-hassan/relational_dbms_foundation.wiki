@@ -11,3 +11,9 @@ A [paranormal](https://en.wikipedia.org/wiki/Paranormal) phenomena of informatio
 In action there is an archiving process occurs on old papers to be saved for a certain amount of time, then it'll be discarded after that. This is a global process on paper-document-systems to maintain the old papers till a certain point of time.
 
 Does it make a sense to save the same amount of data regarding a dead person comparing to its lifetime, besides saving it for a lot of time after 100 years or so 🤔 ???
+
+***
+***
+
+![Hadoop_logo_new](https://github.com/muhamed-hassan/foundation_relational_dbms/assets/17825804/db3c773c-6818-4a34-8547-6053b13475c6)
+
