@@ -1,1 +1,13 @@
-TODO
+# Big-data joke:
+
+A [paranormal](https://en.wikipedia.org/wiki/Paranormal) phenomena of information technology era that says data grows in an [infinite](https://en.wikipedia.org/wiki/Infinity) manner within data lake that costs infinite amount of spent money on infinite data storage on a [finite](https://en.wikipedia.org/wiki/Finite_set) space on [earth](https://en.wikipedia.org/wiki/Earth) 🤪 🥳 🤓 🤡 💩 😱.
+
+**`FYI/FYA:`** collected data is measured in advance based on scientific factors to know the cost of hardware under purchasing NOT based on the butt-holes of those [tribes](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents).
+
+***
+
+**`BTW:`** there is nothing called renewal of official documents or collecting a lot of unnecessary information about yourself just to do something within the [system](https://en.wikipedia.org/wiki/Government). This called [corruption](https://en.wikipedia.org/wiki/Corruption) made via the [tribes of business owners](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) trying to make life harder because they are living on fake materialized money.
+
+In action there is an archiving process occurs on old papers to be saved for a certain amount of time, then it'll be discarded after that. This is a global process on paper-document-systems to maintain the old papers till a certain point of time.
+
+Does it make a sense to save the same amount of data regarding a dead person comparing to its lifetime, besides saving it for a lot of time after 100 years or so 🤔 ???
