@@ -12,6 +12,8 @@ In action there is an archiving process occurs on old papers to be saved for a c
 
 Does it make a sense to save the same amount of data regarding a dead person comparing to its lifetime, besides saving it for a lot of time after 100 years or so 🤔 ???
 
+It's better to read [`this summary`](https://github.com/muhamed-hassan/safe_planet/wiki/Data-storage-Guideline) a bit.
+
 ***
 ***
 
