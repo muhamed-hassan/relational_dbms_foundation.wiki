@@ -17,3 +17,5 @@ Does it make a sense to save the same amount of data regarding a dead person com
 
 ![Hadoop_logo_new](https://github.com/muhamed-hassan/foundation_relational_dbms/assets/17825804/db3c773c-6818-4a34-8547-6053b13475c6)
 
+![1_kW0usTU3tShomMP6Ke-DEg](https://github.com/muhamed-hassan/foundation_relational_dbms/assets/17825804/3ad57f3d-09a5-409b-8d05-37a6d435ac88)
+
