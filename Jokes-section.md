@@ -19,3 +19,4 @@ Does it make a sense to save the same amount of data regarding a dead person com
 
 ![1_kW0usTU3tShomMP6Ke-DEg](https://github.com/muhamed-hassan/foundation_relational_dbms/assets/17825804/3ad57f3d-09a5-409b-8d05-37a6d435ac88)
 
+![cloudera_logo_darkorange](https://github.com/muhamed-hassan/foundation_relational_dbms/assets/17825804/eed73b5a-e09f-4d95-aca2-702a508755c1)
