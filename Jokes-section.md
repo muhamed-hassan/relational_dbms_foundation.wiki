@@ -1,3 +1,11 @@
+![giphy (1)](https://github.com/muhamed-hassan/foundation_relational_dbms/assets/17825804/ee1ee5e5-1f10-4952-8f81-eabafa1410ca)
+
+![giphy](https://github.com/muhamed-hassan/foundation_relational_dbms/assets/17825804/20143d84-318e-460e-8404-ed41cbbe4dcf)
+
+![giphy (2)](https://github.com/muhamed-hassan/foundation_relational_dbms/assets/17825804/cbdb6e76-b66d-409c-b0fb-b6deb75bae6c)
+
+***
+
 # Big-data joke:
 
 A [paranormal](https://en.wikipedia.org/wiki/Paranormal) phenomena of information technology era that says [data](https://en.wikipedia.org/wiki/Data_(computer_science)) grows in an [infinite](https://en.wikipedia.org/wiki/Infinity) manner within data lake that costs infinite amount of spent money on infinite data storage on a [finite](https://en.wikipedia.org/wiki/Finite_set) space on [earth](https://en.wikipedia.org/wiki/Earth) 🤪 🥳 🤓 🤡 💩 😱.
