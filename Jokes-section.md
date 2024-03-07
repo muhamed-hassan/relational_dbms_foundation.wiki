@@ -37,3 +37,4 @@ It's better to read [`this summary`](https://github.com/muhamed-hassan/safe_plan
 
 ![Apache_Pig_Logo svg](https://github.com/muhamed-hassan/foundation_relational_dbms/assets/17825804/3d42ca89-c6d0-4080-9f9f-63b93bd95241)
 
+![1920_1280-1536x1024](https://github.com/muhamed-hassan/foundation_relational_dbms/assets/17825804/2e5f2bc3-aa16-4fa8-8a78-1106c04d19e6)
