@@ -6,6 +6,8 @@
 
 ![giphy](https://github.com/muhamed-hassan/foundation_relational_dbms/assets/17825804/ff1697ee-40f2-41a2-836d-909cbc681587)
 
+![gipttthy](https://github.com/muhamed-hassan/foundation_relational_dbms/assets/17825804/19ffd17b-e56b-49d0-bf12-86d6e94501ed)
+
 ***
 
 # Big-data joke:
