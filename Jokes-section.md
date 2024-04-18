@@ -1,8 +1,10 @@
 ![giphy (1)](https://github.com/muhamed-hassan/foundation_relational_dbms/assets/17825804/ee1ee5e5-1f10-4952-8f81-eabafa1410ca)
 
-![giphy](https://github.com/muhamed-hassan/foundation_relational_dbms/assets/17825804/20143d84-318e-460e-8404-ed41cbbe4dcf)
+![giphy x](https://github.com/muhamed-hassan/foundation_relational_dbms/assets/17825804/20143d84-318e-460e-8404-ed41cbbe4dcf)
 
 ![giphy (2)](https://github.com/muhamed-hassan/foundation_relational_dbms/assets/17825804/cbdb6e76-b66d-409c-b0fb-b6deb75bae6c)
+
+![giphy](https://github.com/muhamed-hassan/foundation_relational_dbms/assets/17825804/ff1697ee-40f2-41a2-836d-909cbc681587)
 
 ***
 
