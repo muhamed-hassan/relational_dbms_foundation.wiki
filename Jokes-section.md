@@ -38,3 +38,11 @@ It's better to read [`this summary`](https://github.com/muhamed-hassan/safe_plan
 ![Apache_Pig_Logo svg](https://github.com/muhamed-hassan/foundation_relational_dbms/assets/17825804/3d42ca89-c6d0-4080-9f9f-63b93bd95241)
 
 ![1920_1280-1536x1024](https://github.com/muhamed-hassan/foundation_relational_dbms/assets/17825804/2e5f2bc3-aa16-4fa8-8a78-1106c04d19e6)
+
+![oracle](https://github.com/muhamed-hassan/foundation_relational_dbms/assets/17825804/59d31dee-27c1-48fc-bbc4-d53dd14ab0b1)
+
+![pg](https://github.com/muhamed-hassan/foundation_relational_dbms/assets/17825804/1f9d0777-8820-4680-a9bb-7788f8354d02)
+
+![MongoDB_Logo svg](https://github.com/muhamed-hassan/foundation_relational_dbms/assets/17825804/d2f98d34-92ef-470e-9f4a-aa445c13dd4a)
+
+![1200px-Cassandra_logo svg](https://github.com/muhamed-hassan/foundation_relational_dbms/assets/17825804/3369d7ea-dfd8-46a4-8405-c79df29cd3b2)
