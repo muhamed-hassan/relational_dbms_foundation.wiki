@@ -17,6 +17,8 @@
 
 * [Relational Database Management System](https://en.wikibooks.org/wiki/Database_Design/Printable_version)
 
+* [Relational databases](https://en.wikipedia.org/wiki/Relational_database)
+
 ***
 
 If you're a [computer science](https://github.com/muhamed-hassan/safe_planet/wiki/Faculty-of-Engineering) undergraduate, no worries mate 😇 and be open always. Just follow the given [curriculum](https://en.wikipedia.org/wiki/Curriculum) via accredited [professors](https://en.wikipedia.org/wiki/Professor) in a [LEGAL university](https://en.wikipedia.org/wiki/University) which is controlled via a [Government](https://en.wikipedia.org/wiki/Government) worldwide and do their given lab-exercise besides following-up with their fellow [teaching assistants](https://en.wikipedia.org/wiki/Teaching_assistant)
