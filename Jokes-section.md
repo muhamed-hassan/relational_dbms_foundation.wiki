@@ -50,3 +50,7 @@ It's better to read [`this summary`](https://github.com/muhamed-hassan/safe_plan
 ![MongoDB_Logo svg](https://github.com/muhamed-hassan/foundation_relational_dbms/assets/17825804/d2f98d34-92ef-470e-9f4a-aa445c13dd4a)
 
 ![1200px-Cassandra_logo svg](https://github.com/muhamed-hassan/foundation_relational_dbms/assets/17825804/3369d7ea-dfd8-46a4-8405-c79df29cd3b2)
+
+![popular-non-relational-databases-redis](https://github.com/user-attachments/assets/5871c32d-739b-40e9-8b65-199dcb41432c)
+
+![1666700199459](https://github.com/user-attachments/assets/10a6c16a-0b8c-4774-93de-d34d133d1fe0)
