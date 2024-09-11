@@ -1,4 +1,8 @@
+![Data_center6](https://user-images.githubusercontent.com/17825804/219598631-5c389974-1caf-4bc8-8f8f-5a374abd1fe5.jpg)
+
 ![63ad82fab6081b2864da0905_what is rational data base](https://user-images.githubusercontent.com/17825804/219598975-100abafb-e7f6-44c3-a7c9-f1600f4bd00c.png)
+
+![relative_0c940001316559bded819cdbb02ad674dbdeb3057aa001c3c11d7b294a4d308c-e1642520737713](https://user-images.githubusercontent.com/17825804/219598520-d507d4f8-671b-488b-b762-436089cc069f.png)
 
 ***
 
