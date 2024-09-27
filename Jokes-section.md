@@ -10,7 +10,7 @@
 
 ***
 
-# Big-data joke:
+# [Big-data joke](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/wiki/Wonders-of-AI#hindus-creatures-who-eat-and-drink-shit---and-how-they-are-found-in-india):
 
 A [paranormal](https://en.wikipedia.org/wiki/Paranormal) phenomena of information technology era that says [data](https://en.wikipedia.org/wiki/Data_(computer_science)) grows in an [infinite](https://en.wikipedia.org/wiki/Infinity) manner within data lake that costs infinite amount of spent money on infinite data storage on a [finite](https://en.wikipedia.org/wiki/Finite_set) space on [earth](https://en.wikipedia.org/wiki/Earth) 🤪 🥳 🤓 🤡 💩 😱.
 
