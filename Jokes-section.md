@@ -58,3 +58,22 @@ It's better to read [`this summary`](https://github.com/muhamed-hassan/safe_plan
 ![popular-non-relational-databases-redis](https://github.com/user-attachments/assets/5871c32d-739b-40e9-8b65-199dcb41432c)
 
 ![1666700199459](https://github.com/user-attachments/assets/10a6c16a-0b8c-4774-93de-d34d133d1fe0)
+
+***
+***
+
+![What-is-a-distributed-system-distributed-system-sharded-pattern-example](https://github.com/user-attachments/assets/42e68ca6-45c7-4dc3-aa73-b74921843313)
+
+![Data_Warehouse_ _Data-Marts_overview svg](https://github.com/user-attachments/assets/beb5b797-5a8e-457e-aecf-97f5bc5342cf)
+
+![DataOps](https://github.com/user-attachments/assets/f3badff4-048e-4b8b-bb7f-b375b2f9f2f5)
+
+![MicrosoftTeams-image-15](https://github.com/user-attachments/assets/72819630-17db-4e60-b144-7b906e466dcd)
+
+![shifts-in-data-stack](https://github.com/user-attachments/assets/258c85ff-2781-46ed-8975-8d72385640de)
+
+![Untitled-3](https://github.com/user-attachments/assets/f1ac578a-7cb6-4414-bf47-a23137f18876)
+
+![Untitled-4](https://github.com/user-attachments/assets/e78227a7-e6cf-4e01-9c81-249da7ef2ca0)
+
+
