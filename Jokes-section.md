@@ -12,6 +12,12 @@
 
 ![thrissurs-festival-of-kerala](https://github.com/user-attachments/assets/858cd475-51f1-4bd7-bc96-1c38348079eb)
 
+![Indian_Cobra_(Naja_naja)_with_its_snake__charmer__(19375911134)](https://github.com/user-attachments/assets/9b2582fd-5f0a-47e6-8b1f-ecc0a3cd16f2)
+
+![snake-charmers](https://github.com/user-attachments/assets/1a983c1f-6b07-4b5f-a049-91e28b97f0e6)
+
+![giphy](https://github.com/user-attachments/assets/54b03942-7ce5-428c-923c-a8975c721c6e)
+
 ***
 
 # [Big-data joke](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/wiki/Wonders-of-AI#hindus-creatures-who-eat-and-drink-shit---and-how-they-are-found-in-india):
