@@ -41,3 +41,7 @@ If you're a [computer science](https://github.com/muhamed-hassan/safe_planet/wik
 
 ![image](https://user-images.githubusercontent.com/17825804/235357041-8c082100-d98c-4395-a076-45694847b7a6.png)
 
+***
+***
+
+[Recommended quiet places to calm you a bit if you need](https://github.com/muhamed-hassan/safe_planet/wiki/Quiet-places-to-calm-you-a-bit-if-you-need) 🌍 ✅ 💯
