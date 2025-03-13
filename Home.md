@@ -19,11 +19,11 @@
 
 # References:
 
+* [Relational databases - wiki](https://en.wikipedia.org/wiki/Relational_database)
+
+* [Relational Database Management System - wikibook](https://en.wikibooks.org/wiki/Database_Design/Printable_version)
+
 * [Fundamentals of Database Systems](https://github.com/muhamed-hassan/foundation_relational_dbms/files/11302982/Fundamentals.of.Database.Systems.pdf)
-
-* [Relational Database Management System](https://en.wikibooks.org/wiki/Database_Design/Printable_version)
-
-* [Relational databases](https://en.wikipedia.org/wiki/Relational_database)
 
 ***
 
