@@ -2,6 +2,8 @@
 
 ![63ad82fab6081b2864da0905_what is rational data base](https://user-images.githubusercontent.com/17825804/219598975-100abafb-e7f6-44c3-a7c9-f1600f4bd00c.png)
 
+![6662d9221c88ab88133bad62_Basic SQL Commands](https://github.com/user-attachments/assets/63c88fa2-0581-48ed-bb21-adf1e941b2e7)
+
 ***
 
 # [Curriculum](https://en.wikipedia.org/wiki/Curriculum):
