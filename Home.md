@@ -44,4 +44,4 @@ If you're a [computer science](https://github.com/muhamed-hassan/safe_planet/wik
 ***
 ***
 
-[Recommended quiet places to calm you a bit if you need](https://github.com/muhamed-hassan/safe_planet/wiki/Quiet-places-to-calm-you-a-bit-if-you-need) 🌍 ✅ 💯
+# [Recommended quiet places to calm you a bit if you need](https://github.com/muhamed-hassan/safe_planet/wiki/Quiet-places-to-calm-you-a-bit-if-you-need) 🌍 ✅ 💯
