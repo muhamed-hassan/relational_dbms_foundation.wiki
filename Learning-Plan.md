@@ -107,3 +107,6 @@ Happy learning 😉
   - DML
     - [SQL Script](https://github.com/muhamed-hassan/foundation_relational_dbms/blob/master/scripts/dml.sql)
       - [SELECT query](https://github.com/muhamed-hassan/foundation_relational_dbms/blob/master/scripts/select-query.png) 
+
+![R1180068-1024x768](https://github.com/user-attachments/assets/24a3ce66-f4d8-4222-8e83-83151ad5ee86)
+
