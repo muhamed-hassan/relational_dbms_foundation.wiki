@@ -1,6 +1,8 @@
 # [`Tool 🔩 ⚙ 🗜`](https://dev.mysql.com/downloads/mysql/) for getting hands-on-experience during reading is [`MySQL Server`](https://en.wikipedia.org/wiki/MySQL)
 
-![image](https://user-images.githubusercontent.com/17825804/235414690-79f60828-3ed2-4c7f-883c-a60742024749.png)
+![App download](https://github.com/user-attachments/assets/55246f60-f4b3-432d-8aa0-aa15f3874d3f)
+
+![CMD](https://github.com/user-attachments/assets/7f1dd6b7-f871-4d2e-8abd-11c6bcda7df6)
 
 ***
 
