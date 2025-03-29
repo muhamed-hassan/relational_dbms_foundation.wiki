@@ -1,6 +1,6 @@
 ![crowned_by_flame_by_socialgatheringstar_dibqib2-fullview](https://github.com/user-attachments/assets/d3edd4ec-99d9-409c-bac2-0f6afc9bc7be)
 
-### Design process in action:
+# Design process in action:
 
 ERD => [Schema](https://en.wikipedia.org/wiki/Database_schema) => DDL SQL Scripts AKA the database skeleton that will hold data later
 
