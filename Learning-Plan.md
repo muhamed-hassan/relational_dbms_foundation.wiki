@@ -4,7 +4,7 @@
 
 ERD => [Schema](https://en.wikipedia.org/wiki/Database_schema) => DDL SQL Scripts AKA the database skeleton that will hold data later
 
-### Actions on the [data](https://en.wikipedia.org/wiki/Data_(computer_science)) AKA WRITE/READ:
+### Actions on the data AKA WRITE / READ:
 
 **DML as:**
 
