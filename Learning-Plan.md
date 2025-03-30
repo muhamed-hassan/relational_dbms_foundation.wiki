@@ -26,7 +26,7 @@ Happy learning 😉
 ### Lessons:
 
 * Lesson 1
-  - Overview
+  - [Overview](https://en.wikipedia.org/wiki/Relational_database)
     - What is [data](https://en.wikipedia.org/wiki/Data_(computer_science))?
     - [List of Unicode characters](https://en.wikipedia.org/wiki/List_of_Unicode_characters)
     - [Tutorial 1](https://en.wikibooks.org/wiki/Database_Design/Printable_version#Fundamental_Concepts)
