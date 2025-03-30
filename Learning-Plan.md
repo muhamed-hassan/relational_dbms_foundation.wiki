@@ -1,5 +1,3 @@
-![Conversion examples](https://github.com/user-attachments/assets/03f108e7-7d08-42f7-bd0a-053c4e5718ea)
-
 # Design process in action:
 
 ERD => [Schema](https://en.wikipedia.org/wiki/Database_schema) => DDL SQL Scripts AKA the database skeleton that will hold data later
