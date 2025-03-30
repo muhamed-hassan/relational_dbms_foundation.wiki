@@ -1,4 +1,4 @@
-![crowned_by_flame_by_socialgatheringstar_dibqib2-fullview](https://github.com/user-attachments/assets/d3edd4ec-99d9-409c-bac2-0f6afc9bc7be)
+![Conversion examples](https://github.com/user-attachments/assets/03f108e7-7d08-42f7-bd0a-053c4e5718ea)
 
 # Design process in action:
 
