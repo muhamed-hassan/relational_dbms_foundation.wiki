@@ -1,3 +1,5 @@
+# [Big data 😾 🤐 🤓 🤣 😱 🤪 🤡 🏳️‍🌈 💩](https://en.wikipedia.org/wiki/Big_data)
+
 ![giphy (1)](https://github.com/muhamed-hassan/foundation_relational_dbms/assets/17825804/ee1ee5e5-1f10-4952-8f81-eabafa1410ca)
 
 ![giphy x](https://github.com/muhamed-hassan/foundation_relational_dbms/assets/17825804/20143d84-318e-460e-8404-ed41cbbe4dcf)
