@@ -16,8 +16,6 @@
 
 ![snake-charmers](https://github.com/user-attachments/assets/1a983c1f-6b07-4b5f-a049-91e28b97f0e6)
 
-![giphy](https://github.com/user-attachments/assets/54b03942-7ce5-428c-923c-a8975c721c6e)
-
 ***
 
 # [Big-data joke](https://github.com/muhamed-hassan/ai-the-eighth-wonder-of-the-world/wiki/Wonders-of-AI#hindus-creatures-who-eat-and-drink-shit---and-how-they-are-found-in-india):
