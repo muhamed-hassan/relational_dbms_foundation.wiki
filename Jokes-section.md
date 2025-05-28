@@ -72,6 +72,8 @@ It's better to read [`this summary`](https://github.com/muhamed-hassan/safe_plan
 ***
 ***
 
+![big-data asp_final-d2382542261e4dafa0a1faa05ea2fcce](https://github.com/user-attachments/assets/d2136acb-c0eb-477a-ae93-1545dfb70ed1)
+
 ![What-is-a-distributed-system-distributed-system-sharded-pattern-example](https://github.com/user-attachments/assets/42e68ca6-45c7-4dc3-aa73-b74921843313)
 
 ![Data_Warehouse_ _Data-Marts_overview svg](https://github.com/user-attachments/assets/beb5b797-5a8e-457e-aecf-97f5bc5342cf)
