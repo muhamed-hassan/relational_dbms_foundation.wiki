@@ -10,8 +10,6 @@
 
 ![gipttthy](https://github.com/muhamed-hassan/foundation_relational_dbms/assets/17825804/19ffd17b-e56b-49d0-bf12-86d6e94501ed)
 
-![IMG_7774](https://github.com/user-attachments/assets/e4bfaf3a-6bc9-4069-93e0-ace698c48009)
-
 ![thrissurs-festival-of-kerala](https://github.com/user-attachments/assets/858cd475-51f1-4bd7-bc96-1c38348079eb)
 
 ![Indian_Cobra_(Naja_naja)_with_its_snake__charmer__(19375911134)](https://github.com/user-attachments/assets/9b2582fd-5f0a-47e6-8b1f-ecc0a3cd16f2)
