@@ -51,6 +51,10 @@ It's better to read [`this summary`](https://github.com/muhamed-hassan/safe_plan
 
 ![Apache_Pig_Logo svg](https://github.com/muhamed-hassan/foundation_relational_dbms/assets/17825804/3d42ca89-c6d0-4080-9f9f-63b93bd95241)
 
+![1_DfBbVqPXfIXGFQCa1BrV8g](https://github.com/user-attachments/assets/227d9f19-c63f-4c26-87a4-8c7ff0e4e7cb)
+
+![66aa7ee44958e6ba5ec83660_Apache_Solr_Logo_full_1](https://github.com/user-attachments/assets/12539b80-8dd4-4831-bc66-a24299e5ee16)
+
 ![1920_1280-1536x1024](https://github.com/muhamed-hassan/foundation_relational_dbms/assets/17825804/2e5f2bc3-aa16-4fa8-8a78-1106c04d19e6)
 
 ![oracle](https://github.com/muhamed-hassan/foundation_relational_dbms/assets/17825804/59d31dee-27c1-48fc-bbc4-d53dd14ab0b1)
