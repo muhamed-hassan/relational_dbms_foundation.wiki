@@ -6,6 +6,12 @@
 
 ***
 
+# Prerequisites:
+
+Being a software developer specialized in backend development whether you walked through the track of Java-backend-development or the track of C#-backend-development.
+
+***
+
 # [Curriculum](https://en.wikipedia.org/wiki/Curriculum):
 
 * Discrete Mathematics
