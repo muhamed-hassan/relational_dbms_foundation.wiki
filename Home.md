@@ -4,6 +4,8 @@
 
 ![6662d9221c88ab88133bad62_Basic SQL Commands](https://github.com/user-attachments/assets/63c88fa2-0581-48ed-bb21-adf1e941b2e7)
 
+![iv5sgc9yr1n-185-join-types](https://github.com/user-attachments/assets/63c1945f-ba9a-4a51-8f9b-170b106b764e)
+
 ***
 
 # Prerequisites:
