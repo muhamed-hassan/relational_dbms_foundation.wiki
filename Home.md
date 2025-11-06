@@ -27,9 +27,15 @@ Being a software developer specialized in backend development whether you walked
 
 # References:
 
-* [Relational Database Management System - wikibook](https://en.wikibooks.org/wiki/Database_Design/Printable_version)
+* [Relational database management system - wikibook](https://en.wikibooks.org/wiki/Database_Design/Printable_version)
 
-* [Fundamentals of Database Systems](https://github.com/muhamed-hassan/foundation_relational_dbms/files/11302982/Fundamentals.of.Database.Systems.pdf)
+* [Fundamentals of database systems](https://github.com/muhamed-hassan/foundation_relational_dbms/files/11302982/Fundamentals.of.Database.Systems.pdf)
+
+* [Learning SQL](https://github.com/user-attachments/files/23386982/Learning.SQL.pdf)
+
+* [SQL cookbook](https://github.com/user-attachments/files/23386986/SQL.Cookbook.pdf)
+
+* [Getting started with SQL and databases](https://github.com/user-attachments/files/23386994/Getting.Started.with.SQL.and.Databases.pdf)
 
 ***
 
