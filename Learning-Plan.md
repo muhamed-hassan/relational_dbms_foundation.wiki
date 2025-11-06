@@ -84,9 +84,9 @@ Happy learning 😉
       - [DDL Examples](https://en.wikibooks.org/wiki/Database_Design/Printable_version#Part_1_%E2%80%93_DDL)
     - [Data manipulation language](https://en.wikipedia.org/wiki/Data_manipulation_language)
       - [Overview over DML](https://en.wikibooks.org/wiki/Database_Design/Printable_version#SQL_Data_Manipulation_Language)   
-      - [INSERT INTO Statement](https://www.w3schools.com/sql/sql_insert.asp)   
-      - [UPDATE Statement](https://www.w3schools.com/sql/sql_update.asp)   
-      - [DELETE Statement](https://www.w3schools.com/sql/sql_delete.asp)   
+      - INSERT INTO Statement
+      - UPDATE Statement
+      - DELETE Statement
       - Queries    
         - [SELECT Statement](https://en.wikibooks.org/wiki/Database_Design/Printable_version#SELECT_Statement)
           - Required form on this level:
@@ -96,11 +96,11 @@ Happy learning 😉
               WHERE  predicate
               ORDER BY fields
             ```
-        - [Joins](https://www.w3schools.com/sql/sql_join.asp)
-          - [INNER JOIN](https://www.w3schools.com/sql/sql_join_inner.asp)
-          - [LEFT JOIN](https://www.w3schools.com/sql/sql_join_left.asp)
-          - [RIGHT JOIN](https://www.w3schools.com/sql/sql_join_right.asp)
-          - [FULL OUTER JOIN](https://www.w3schools.com/sql/sql_join_full.asp)
+        - Joins
+          - INNER JOIN
+          - LEFT JOIN
+          - RIGHT JOIN
+          - FULL OUTER JOIN
       - [Exercises](https://en.wikibooks.org/wiki/Database_Design/Printable_version#Part_2_%E2%80%93_Create_the_Following_SQL_Statements)
 
 * Lesson 5
