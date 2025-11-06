@@ -1,6 +1,6 @@
 ![crowned_by_flame_by_socialgatheringstar_dibqib2-fullview](https://github.com/user-attachments/assets/d3edd4ec-99d9-409c-bac2-0f6afc9bc7be)
 
-# Example:
+# Example taken from this [book](https://github.com/muhamed-hassan/foundation_relational_dbms/files/11302982/Fundamentals.of.Database.Systems.pdf):
 
 We now present another example, a UNIVERSITY database, to illustrate the ER modeling concepts. Suppose that a database is needed to keep track of student enrollments in classes and students’ final grades. After analyzing the mini-world rules and the users’ needs, the requirements for this database were determined to be as follows (for brevity, we show the chosen entity type names and attribute names for the conceptual schema in parentheses as we describe the requirements; relationship type names are only shown in the ER schema diagram):
 
