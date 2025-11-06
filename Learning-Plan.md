@@ -19,6 +19,8 @@ ERD => [Schema](https://en.wikipedia.org/wiki/Database_schema) => DDL SQL Script
 
 Open lessons by order, then check the added links to start on.
 
+[Check the references section](https://github.com/muhamed-hassan/foundation_relational_dbms/wiki#references) to get more information about the required topics.
+
 Happy learning 😉
 
 ***
