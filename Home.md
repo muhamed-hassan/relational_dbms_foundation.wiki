@@ -31,6 +31,10 @@ Being a software developer specialized in backend development whether you walked
 
 * [Fundamentals of database systems](https://github.com/muhamed-hassan/foundation_relational_dbms/files/11302982/Fundamentals.of.Database.Systems.pdf)
 
+* [Database concepts](https://drive.google.com/file/d/1KbqQgqAJ_4UducZuHetLQsXcOyL98CHk/view?usp=sharing)
+
+* [Database systems. design, implementation and management](https://drive.google.com/file/d/1srzibKCVos1prB9S2zefU-IJ8fyzUaoo/view?usp=sharing)
+
 * [Learning SQL](https://github.com/user-attachments/files/23386982/Learning.SQL.pdf)
 
 * [SQL cookbook](https://github.com/user-attachments/files/23386986/SQL.Cookbook.pdf)
