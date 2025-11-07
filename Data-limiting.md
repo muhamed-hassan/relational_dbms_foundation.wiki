@@ -14,3 +14,11 @@ Used from: `LIMIT <row_count> [OFFSET <starting_point>];`
 **OFFSET (optional):** This parameter specifies the starting point of the rows that will be returned, as its index. If omitted, it defaults to 0, meaning the results start from the first row. 
 
 # SQL Server:
+
+Used form:
+
+```
+SELECT TOP number|percent <field_1>, <field_2>, .., <field_N>
+FROM   <table>
+WHERE  <condition>;
+```
