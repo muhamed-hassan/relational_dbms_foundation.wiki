@@ -3,7 +3,7 @@ Data limiting refers to the process of restricting the number of rows returned b
 ***
 ***
 
-# MySQL:
+# MySQL Server:
 
 Use `LIMIT` clause.
 
