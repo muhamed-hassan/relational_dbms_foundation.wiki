@@ -7,4 +7,10 @@ Data limiting refers to the process of restricting the number of rows returned b
 
 Use `LIMIT` clause.
 
+Used from: `LIMIT <row_count> [OFFSET <starting_point>];`
+
+**row_count:** This required parameter specifies the maximum number of rows to return.
+
+**OFFSET (optional):** This parameter specifies the starting point of the rows that will be returned, as its index. If omitted, it defaults to 0, meaning the results start from the first row. 
+
 # SQL Server:
