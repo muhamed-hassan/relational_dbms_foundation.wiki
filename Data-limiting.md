@@ -5,4 +5,6 @@ Data limiting refers to the process of restricting the number of rows returned b
 
 # MySQL:
 
+Use `LIMIT` clause.
+
 # SQL Server:
