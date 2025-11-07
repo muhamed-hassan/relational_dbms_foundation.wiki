@@ -28,80 +28,50 @@ Happy learning 😉
 ### Lessons:
 
 * Lesson 1
-  - [Overview](https://en.wikipedia.org/wiki/Relational_database)
-    - What is [data](https://en.wikipedia.org/wiki/Data_(computer_science))?
-    - [List of Unicode characters](https://en.wikipedia.org/wiki/List_of_Unicode_characters)
-    - [Tutorial 1](https://en.wikibooks.org/wiki/Database_Design/Printable_version#Fundamental_Concepts)
-    - [Tutorial 2](https://en.wikipedia.org/wiki/Database#Terminology_and_overview)
-    - [Tutorial 3](https://en.wikipedia.org/wiki/Database#History)
-    - [Tutorial 4](https://en.wikipedia.org/wiki/Database#Database_management_system)
-    - [Tutorial 5](https://en.wikipedia.org/wiki/Database#Application)
+  - [What is a relational database?](https://en.wikipedia.org/wiki/Relational_database)
+  - What is [data](https://en.wikipedia.org/wiki/Data_(computer_science))?
+  - [List of Unicode characters](https://en.wikipedia.org/wiki/List_of_Unicode_characters)
 
 * Lesson 2
-  - What is a relational database?
-    - [Tutorial 1](https://en.wikipedia.org/wiki/Relational_database#History)
-    - [Tutorial 2](https://en.wikipedia.org/wiki/Relational_database#Relational_model)
-    - [Tutorial 3](https://en.wikipedia.org/wiki/Relational_database#Keys)
-    - [Tutorial 4](https://en.wikipedia.org/wiki/Relational_database#Terminology)
-    - [Tutorial 5](https://en.wikipedia.org/wiki/Relational_database#Relations_or_tables)
-    - [Tutorial 6](https://en.wikipedia.org/wiki/Relational_database#Relational_operations)
-    - [Tutorial 7](https://en.wikipedia.org/wiki/Relational_database#RDBMS)
-
-* Lesson 3
-  - [ERD](https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model) => Entity Relational Diagram
-    - [The Relational Data Model](https://en.wikibooks.org/wiki/Database_Design/Printable_version#The_Relational_Data_Model)
-      - **`Study the entire chapter`**
-      - ![image](https://user-images.githubusercontent.com/17825804/233823196-4e38271a-e60c-41c8-bd3f-9a8fcfb3d5ad.png)
-    - [The Entity Relationship Data Model](https://en.wikibooks.org/wiki/Database_Design/Printable_version#The_Entity_Relationship_Data_Model)
-      - **`Study the entire chapter`**
-      - ![image](https://user-images.githubusercontent.com/17825804/233823241-1f4a7265-7785-45ed-b8d7-b706aa1d1478.png)
-    - [Integrity Rules and Constraints](https://en.wikibooks.org/wiki/Database_Design/Printable_version#Integrity_Rules_and_Constraints)
-      - **`Study the highlighted points in red`**
-      - ![image](https://user-images.githubusercontent.com/17825804/233823546-839cb23b-b986-496d-96c2-a5335dbf5cc8.png)
-    - [ER Modeling](https://en.wikibooks.org/wiki/Database_Design/Printable_version#ER_Modeling)
-      - **`Study the entire chapter`**
-      - ![image](https://user-images.githubusercontent.com/17825804/233823711-a3942548-3921-4d54-a05f-02bb03738d5d.png)
-      - Examples:
-        - [University Registration Data Model](https://en.wikibooks.org/wiki/Database_Design/Printable_version#University_Registration_Data_Model_Example)
-          - **`Study the entire chapter`**
-          - ![image](https://user-images.githubusercontent.com/17825804/233823875-7855d745-611b-41e6-a83c-eaba9f1a58dc.png)
+  - Data modeling using [ERD](https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model)
+    - [The relational data model](https://en.wikipedia.org/wiki/Relational_model)
+    - Integrity rules and constraints
+      - [Referential integrity](https://en.wikipedia.org/wiki/Referential_integrity)
+      - [Primary key](https://en.wikipedia.org/wiki/Primary_key) vs. [foreign key](https://en.wikipedia.org/wiki/Foreign_key)
+    - ER modeling
+      - Example:
         - [ERD of a university](https://github.com/muhamed-hassan/foundation_relational_dbms/wiki/ERD-of-a-university)
           - Taken example from [**Fundamentals of Database Systems**](https://github.com/muhamed-hassan/foundation_relational_dbms/files/11302982/Fundamentals.of.Database.Systems.pdf) book
-          - Page 123 to 125
-      - [Exercises](https://en.wikibooks.org/wiki/Database_Design/Printable_version#Sample_ERD_Exercises)
-        - **`Study the entire chapter`**
-        - ![image](https://user-images.githubusercontent.com/17825804/233823913-1ca25b01-4cb8-4013-b0fc-80ff91bf0528.png)
+          - Page 123 to 125      
+
+* Lesson 3
     - [ERD mapping to schema](https://en.wikipedia.org/wiki/Conceptual_schema)
       - [Mapping to schema of a company](https://github.com/muhamed-hassan/foundation_relational_dbms/wiki/Mapping-to-schema-of-a-company)
-        - Taken example from [**Fundamentals of Database Systems**](https://github.com/muhamed-hassan/foundation_relational_dbms/files/11302982/Fundamentals.of.Database.Systems.pdf) book
+        - Taken example from [**Fundamentals of database systems**](https://github.com/muhamed-hassan/foundation_relational_dbms/files/11302982/Fundamentals.of.Database.Systems.pdf) book
         - Page 321 to 327
 
 * Lesson 4
   - [SQL](https://en.wikipedia.org/wiki/SQL)
-    - [Schema translation into SQL scripts AKA `Database Skeleton` using DDL](https://en.wikipedia.org/wiki/Data_definition_language)
-      - [**MySQL** Data Types](https://github.com/muhamed-hassan/foundation_relational_dbms/wiki/MySQL-Data-Types)
-      - [SQL Lab with Solution](https://en.wikibooks.org/wiki/Database_Design/Orders_and_Data)
-      - [DDL Examples](https://en.wikibooks.org/wiki/Database_Design/Printable_version#Part_1_%E2%80%93_DDL)
+    - [Schema translation into SQL scripts AKA `database skeleton` using DDL](https://en.wikipedia.org/wiki/Data_definition_language)
+      - [**MySQL** data types](https://github.com/muhamed-hassan/foundation_relational_dbms/wiki/MySQL-Data-Types)
     - [Data manipulation language](https://en.wikipedia.org/wiki/Data_manipulation_language)
-      - [Overview over DML](https://en.wikibooks.org/wiki/Database_Design/Printable_version#SQL_Data_Manipulation_Language)   
-      - INSERT INTO Statement
-      - UPDATE Statement
-      - DELETE Statement
+      - [INSERT INTO](https://en.wikipedia.org/wiki/Insert_(SQL))
+      - [UPDATE](https://en.wikipedia.org/wiki/Update_(SQL))
+      - [DELETE](https://en.wikipedia.org/wiki/Delete_(SQL))
       - Queries    
-        - [SELECT Statement](https://en.wikibooks.org/wiki/Database_Design/Printable_version#SELECT_Statement)
-          - Required form on this level:
+        - [SELECT](https://en.wikipedia.org/wiki/Select_(SQL))
+          - Basic form is retrieving data from a single table:
             ```
-              SELECT item(s)
-              FROM  table(s)
-              WHERE  predicate
-              ORDER BY fields
+              SELECT  <field_1>, <field_2>, .., <field_N>
+              FROM    <table>;              
             ```
-        - Joins
+            - can include `WHERE <condition(s)>;` clause to filter the retrieved data based on certain condition(s)
+            - can include [`GROUP BY`](https://en.wikipedia.org/wiki/Group_by_(SQL))` <field_X>;` clause to apply an [aggregate function](https://en.wikipedia.org/wiki/Aggregate_function) to a certain field
+            - can include [`HAVING`](https://en.wikipedia.org/wiki/Having_(SQL))` <condition(s)>;` to filter the aggregated data by applying certain condition on the applied aggregate function
+            - can include [`ORDER BY`](https://en.wikipedia.org/wiki/Order_by)` <field_X> ASC|DESC;` clause to sort the retrieved data ascending or descending based on the value of a certain field
+        - Joins [Used when you want to retrieve data from more than one table with **certain relation** between them]
           - INNER JOIN
-          - LEFT JOIN
-          - RIGHT JOIN
-          - FULL OUTER JOIN
-      - [Exercises](https://en.wikibooks.org/wiki/Database_Design/Printable_version#Part_2_%E2%80%93_Create_the_Following_SQL_Statements)
+  - What is the [analytics](https://en.wikipedia.org/wiki/Analytics)?
 
 * Lesson 5
   - DDL
