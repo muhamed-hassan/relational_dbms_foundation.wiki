@@ -1,3 +1,5 @@
+![217624](https://github.com/user-attachments/assets/78c902cf-38cb-4c1b-acbd-db309204ad0f)
+
 Data limiting refers to the process of restricting the number of rows returned by a query. This is particularly useful when dealing with large datasets, implementing pagination, or optimizing query performance by reducing the amount of data transferred. Different SQL database systems employ various clauses to achieve this.
 
 ***
