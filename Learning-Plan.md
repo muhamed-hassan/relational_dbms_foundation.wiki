@@ -69,6 +69,7 @@ Happy learning 😉
             - can include [`GROUP BY`](https://en.wikipedia.org/wiki/Group_by_(SQL))` <field_X>;` clause to apply an [aggregate function](https://en.wikipedia.org/wiki/Aggregate_function) to a certain field
             - can include [`HAVING`](https://en.wikipedia.org/wiki/Having_(SQL))` <condition(s)>;` to filter the aggregated data by applying certain condition on the applied aggregate function
             - can include [`ORDER BY`](https://en.wikipedia.org/wiki/Order_by)` <field_X> ASC|DESC;` clause to sort the retrieved data ascending or descending based on the value of a certain field
+            - can include [data limiting clause](https://github.com/muhamed-hassan/foundation_relational_dbms/wiki/Data-limiting)
           - [Example](https://github.com/muhamed-hassan/messaging-poc/wiki/data-aggregation-example)
         - Joins [Used when you want to retrieve data from more than one table with **certain relation** between them]
           - INNER JOIN
