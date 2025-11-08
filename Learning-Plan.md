@@ -73,11 +73,12 @@ Happy learning 😉
           - [Example](https://github.com/muhamed-hassan/messaging-poc/wiki/data-aggregation-example)
         - Joins [Used when you want to retrieve data from more than one table with **certain relation** between them]
           - INNER JOIN
-            - Basic form is retrieving some data from a 2 tables at least:
+            - Basic form is retrieving some data from `] 2 - n [` tables:
              ```
                SELECT <field_1>, <field_2>, .., <field_N>
                FROM <table_1>
-                 INNER JOIN <table_2> ON <table_1>.<fk_field> = <table_2>.<pk_field>;
+                 INNER JOIN <table_2> ON <table_1>.<fk-1_field> = <table_2>.<pk_field>
+                 [INNER JOIN <table_n> ON <table_1>.<fk-n_field> = <table_n>.<pk_field>];
              ```
   - What is the [analytics](https://en.wikipedia.org/wiki/Analytics)?
 
