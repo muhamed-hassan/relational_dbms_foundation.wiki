@@ -75,10 +75,12 @@ Happy learning 😉
           - INNER JOIN
             - Basic form is retrieving some data from `] 2 - n [` tables:
              ```
-               SELECT <field_1>, <field_2>, .., <field_N>
+               SELECT <field_1>, <field_2>, .., <field_x>
                FROM <table_1>
-                 INNER JOIN <table_2> ON <table_1>.<fk-1_field> = <table_2>.<pk_field>
-                 [INNER JOIN <table_n> ON <table_1>.<fk-n_field> = <table_n>.<pk_field>];
+                 INNER JOIN <table_2> ON <table_1>.<fk-to-tbl-2_field> = <table_2>.<pk_field>
+                 INNER JOIN <table_3> ON <table_1>.<fk-to-tbl-3_field> = <table_3>.<pk_field>
+                 ..
+                 [INNER JOIN <table_n> ON <table_1>.<fk-to-tbl-n_field> = <table_n>.<pk_field>];
              ```
   - What is the [analytics](https://en.wikipedia.org/wiki/Analytics)?
 
