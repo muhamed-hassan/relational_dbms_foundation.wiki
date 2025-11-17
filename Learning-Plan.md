@@ -80,7 +80,7 @@ Happy learning 😉
                  INNER JOIN <table_2> ON <table_1>.<fk-to-tbl-2_field> = <table_2>.<pk_field>
                  INNER JOIN <table_3> ON <table_1>.<fk-to-tbl-3_field> = <table_3>.<pk_field>
                  ..
-                 [INNER JOIN <table_n> ON <table_1>.<fk-to-tbl-n_field> = <table_n>.<pk_field>];
+                 INNER JOIN <table_n> ON <table_1>.<fk-to-tbl-n_field> = <table_n>.<pk_field>;
              ```
   - What is the [analytics](https://en.wikipedia.org/wiki/Analytics)?
 
