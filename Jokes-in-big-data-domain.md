@@ -13,3 +13,13 @@
 ![Untitled-3](https://github.com/user-attachments/assets/f1ac578a-7cb6-4414-bf47-a23137f18876)
 
 ![Untitled-4](https://github.com/user-attachments/assets/e78227a7-e6cf-4e01-9c81-249da7ef2ca0)
+
+![data-mining-49e2707e28c647ae95ada2852bfff11d](https://github.com/user-attachments/assets/b2858723-b4a8-4e6c-9b8b-e667da0e50fb)
+
+![data-warehousing asp-final-a804b5730985408280b30693e478a690](https://github.com/user-attachments/assets/ffb62db4-9aaa-4e74-9b74-c3c2d7367587)
+
+![typical-processes-of-data-mining](https://github.com/user-attachments/assets/39ba6994-9d14-4de6-9837-5086a7b56cb8)
+
+![1_XV9Km_sxwVw7uMYJANt2dA](https://github.com/user-attachments/assets/34860fed-cf00-4ff0-98f0-a9562779be37)
+
+![Business-Intelligence-Vs-Data-Mining](https://github.com/user-attachments/assets/4525ff84-e7ed-4fb0-87ab-708deed0e94a)
