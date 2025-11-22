@@ -40,6 +40,8 @@ Happy learning 😉
     - Relationship
       - role
       - [cardinality](https://en.wikipedia.org/wiki/Cardinality_(data_modeling))
+        - 1 : m
+        - m : n
 
 * Lesson 3
     - [ERD mapping to schema](https://en.wikipedia.org/wiki/Database_schema)
