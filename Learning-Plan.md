@@ -2,7 +2,7 @@
 
 # Design process in action:
 
-ERD => [Schema](https://en.wikipedia.org/wiki/Database_schema) => DDL SQL Scripts AKA the database skeleton that will hold data later
+ERD => Schema => DDL SQL Scripts AKA the database skeleton that will hold data later
 
 ### Actions on the data AKA WRITE / READ:
 
@@ -33,8 +33,7 @@ Happy learning 😉
   - [List of Unicode characters](https://en.wikipedia.org/wiki/List_of_Unicode_characters)
 
 * Lesson 2
-  - Data modeling using [ERD](https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model)
-    - [The relational data model](https://en.wikipedia.org/wiki/Relational_model)
+  - [ERD](https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model)
     - Integrity rules and constraints
       - [Referential integrity](https://en.wikipedia.org/wiki/Referential_integrity)
       - [Primary key](https://en.wikipedia.org/wiki/Primary_key) vs. [foreign key](https://en.wikipedia.org/wiki/Foreign_key)
@@ -45,7 +44,7 @@ Happy learning 😉
           - Page 123 to 125      
 
 * Lesson 3
-    - [ERD mapping to schema](https://en.wikipedia.org/wiki/Conceptual_schema)
+    - [ERD mapping to schema](https://en.wikipedia.org/wiki/Database_schema)
       - [Mapping to schema of a company](https://github.com/muhamed-hassan/foundation_relational_dbms/wiki/Mapping-to-schema-of-a-company)
         - Taken example from [**Fundamentals of database systems**](https://github.com/muhamed-hassan/foundation_relational_dbms/files/11302982/Fundamentals.of.Database.Systems.pdf) book
         - Page 321 to 327
