@@ -34,8 +34,12 @@ Happy learning 😉
 
 * Lesson 2
   - [ERD](https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model)
-    - Integrity rules and constraints
-      - [Referential integrity](https://en.wikipedia.org/wiki/Referential_integrity)
+    - Entity
+      - [primary key](https://en.wikipedia.org/wiki/Primary_key)
+      - attributes
+    - Relationship
+      - role
+      - [cardinality](https://en.wikipedia.org/wiki/Cardinality_(data_modeling))
 
 * Lesson 3
     - [ERD mapping to schema](https://en.wikipedia.org/wiki/Database_schema)
