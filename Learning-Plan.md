@@ -36,18 +36,10 @@ Happy learning 😉
   - [ERD](https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model)
     - Integrity rules and constraints
       - [Referential integrity](https://en.wikipedia.org/wiki/Referential_integrity)
-      - [Primary key](https://en.wikipedia.org/wiki/Primary_key) vs. [foreign key](https://en.wikipedia.org/wiki/Foreign_key)
-    - ER modeling
-      - Example:
-        - [ERD of a university](https://github.com/muhamed-hassan/foundation_relational_dbms/wiki/ERD-of-a-university)
-          - Taken example from [**Fundamentals of Database Systems**](https://github.com/muhamed-hassan/foundation_relational_dbms/files/11302982/Fundamentals.of.Database.Systems.pdf) book
-          - Page 123 to 125      
 
 * Lesson 3
     - [ERD mapping to schema](https://en.wikipedia.org/wiki/Database_schema)
-      - [Mapping to schema of a company](https://github.com/muhamed-hassan/foundation_relational_dbms/wiki/Mapping-to-schema-of-a-company)
-        - Taken example from [**Fundamentals of database systems**](https://github.com/muhamed-hassan/foundation_relational_dbms/files/11302982/Fundamentals.of.Database.Systems.pdf) book
-        - Page 321 to 327
+      - [Primary key](https://en.wikipedia.org/wiki/Primary_key) vs. [foreign key](https://en.wikipedia.org/wiki/Foreign_key)
 
 * Lesson 4
   - [SQL](https://en.wikipedia.org/wiki/SQL)
