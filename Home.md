@@ -15,7 +15,7 @@ Being a software developer specialized in backend development whether you walked
 * Discrete Mathematics
   - [Set Theory](https://en.wikibooks.org/wiki/Discrete_Mathematics/Set_theory) => later you can consider the DB-table as a unique SET of records
 
-* [Relational Database Management System](https://github.com/muhamed-hassan/foundation_relational_dbms/wiki/Learning-Plan)
+* [Relational database management system](https://github.com/muhamed-hassan/foundation_relational_dbms/wiki/Learning-Plan)
 
 * Working with SQL via [MySQL Server](https://github.com/muhamed-hassan/foundation_relational_dbms/wiki/MySQL-Server)
 
@@ -25,17 +25,15 @@ Being a software developer specialized in backend development whether you walked
 
 * [Relational database management system - wikibook](https://en.wikibooks.org/wiki/Database_Design/Printable_version)
 
-* [Fundamentals of database systems](https://github.com/muhamed-hassan/foundation_relational_dbms/files/11302982/Fundamentals.of.Database.Systems.pdf)
-
 * [Database concepts](https://drive.google.com/file/d/1KbqQgqAJ_4UducZuHetLQsXcOyL98CHk/view?usp=sharing)
 
 * [Database systems. design, implementation and management](https://drive.google.com/file/d/1srzibKCVos1prB9S2zefU-IJ8fyzUaoo/view?usp=sharing)
 
+* [Getting started with SQL and databases](https://github.com/user-attachments/files/23386994/Getting.Started.with.SQL.and.Databases.pdf)
+
 * [Learning SQL](https://github.com/user-attachments/files/23386982/Learning.SQL.pdf)
 
 * [SQL cookbook](https://github.com/user-attachments/files/23386986/SQL.Cookbook.pdf)
-
-* [Getting started with SQL and databases](https://github.com/user-attachments/files/23386994/Getting.Started.with.SQL.and.Databases.pdf)
 
 ***
 
