@@ -2,7 +2,7 @@
 
 # Design process in action:
 
-ERD => Schema => DDL SQL Scripts AKA the database skeleton that will hold data later
+ERD => Schema => DDL (SQL Scripts AKA the database skeleton that will hold data later)
 
 ### Actions on the data AKA WRITE / READ:
 
@@ -50,9 +50,9 @@ Happy learning 😉
 
 * Lesson 4
   - [SQL](https://en.wikipedia.org/wiki/SQL)
-    - [Schema translation into SQL scripts AKA `database skeleton` using DDL](https://en.wikipedia.org/wiki/Data_definition_language)
+    - [DDL](https://en.wikipedia.org/wiki/Data_definition_language)
       - [**MySQL** data types](https://github.com/muhamed-hassan/foundation_relational_dbms/wiki/MySQL-Data-Types)
-    - [Data manipulation language](https://en.wikipedia.org/wiki/Data_manipulation_language)
+    - [DML](https://en.wikipedia.org/wiki/Data_manipulation_language)
       - [INSERT INTO](https://en.wikipedia.org/wiki/Insert_(SQL))
       - [UPDATE](https://en.wikipedia.org/wiki/Update_(SQL))
       - [DELETE](https://en.wikipedia.org/wiki/Delete_(SQL))
