@@ -27,8 +27,6 @@ Being a software developer specialized in backend development whether you walked
 
 * [Relational database management system - wikibook](https://en.wikibooks.org/wiki/Database_Design/Printable_version)
 
-* [Database concepts](https://drive.google.com/file/d/1KbqQgqAJ_4UducZuHetLQsXcOyL98CHk/view?usp=sharing)
-
 * [Getting started with SQL and databases](https://github.com/user-attachments/files/23386994/Getting.Started.with.SQL.and.Databases.pdf)
 
 * [Learning SQL](https://github.com/user-attachments/files/23386982/Learning.SQL.pdf)
