@@ -52,8 +52,8 @@ Happy learning 😉
           - primary key -> [primary key](https://en.wikipedia.org/wiki/Primary_key)
           - attributes -> columns along with its data type
         - Relationship 
-          - 1 : m -> [foreign key](https://en.wikipedia.org/wiki/Foreign_key) from the many side that refers to the primary key of the one side
-          - m : n -> make a bridge table that have [foreign key](https://en.wikipedia.org/wiki/Foreign_key)s that refer to the primary keys of the contributor entities in the many-to-many relationship. Note that you have yo create a primary key for this bridge table as well.
+          - 1 : m -> [foreign key](https://en.wikipedia.org/wiki/Foreign_key) from the many side that refers to the primary key of the one side.
+          - m : n -> make a bridge table that have [foreign key](https://en.wikipedia.org/wiki/Foreign_key)s that refer to the primary keys of the contributor entities in the many-to-many relationship. Note that you have to create a primary key for that bridge table as well.
 
 * Lesson 4
   - [SQL](https://en.wikipedia.org/wiki/SQL)
