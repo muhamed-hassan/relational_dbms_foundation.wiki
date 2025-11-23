@@ -43,6 +43,7 @@ Happy learning 😉
       - [cardinality](https://en.wikipedia.org/wiki/Cardinality_(data_modeling))
         - 1 : m
         - m : n
+  - [Normalization](https://en.wikipedia.org/wiki/Database_normalization)
 
 * Lesson 3
     - [ERD mapping to schema](https://en.wikipedia.org/wiki/Database_schema)
