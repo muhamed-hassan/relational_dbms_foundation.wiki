@@ -12,9 +12,6 @@ Being a software developer specialized in backend development whether you walked
 
 # [Curriculum](https://en.wikipedia.org/wiki/Curriculum):
 
-* Discrete Mathematics
-  - [Set Theory](https://en.wikibooks.org/wiki/Discrete_Mathematics/Set_theory) => later you can consider the DB-table as a unique SET of records
-
 * [Relational database management system](https://github.com/muhamed-hassan/foundation_relational_dbms/wiki/Learning-Plan)
 
 * Working with SQL via [MySQL Server](https://github.com/muhamed-hassan/foundation_relational_dbms/wiki/MySQL-Server)
