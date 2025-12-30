@@ -3,11 +3,6 @@
 ![6662d9221c88ab88133bad62_Basic SQL Commands](https://github.com/user-attachments/assets/63c88fa2-0581-48ed-bb21-adf1e941b2e7)
 
 ***
-
-# Prerequisites:
-
-Being a software developer specialized in backend development whether you walked through the track of [Java-backend-development](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-Java-Developers-%5BBackend%5D) or the track of [C#-backend-development](https://github.com/muhamed-hassan/c-sharp-dev-foundation).
-
 ***
 
 # [Curriculum](https://en.wikipedia.org/wiki/Curriculum):
