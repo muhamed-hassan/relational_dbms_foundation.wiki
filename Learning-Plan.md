@@ -30,7 +30,6 @@ Happy learning 😉
 * Lesson 1
   - [What is a relational database?](https://en.wikipedia.org/wiki/Relational_database)
   - What is [data](https://en.wikipedia.org/wiki/Data_(computer_science))?
-  - [List of Unicode characters](https://en.wikipedia.org/wiki/List_of_Unicode_characters)
 
 * Lesson 2
   - [ERD](https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model)
