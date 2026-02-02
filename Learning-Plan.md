@@ -35,7 +35,12 @@ Happy learning 😉
   - [ERD](https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model)
     - Entity
       - [primary key](https://en.wikipedia.org/wiki/Primary_key)
+        - represented by an oval that contains an underlined text
       - attributes
+        - stored (as date of birth)
+          - represented by an oval
+        - calculated (as current age that is based on the stored date of birth)
+          - represented by a dashed oval
     - Relationship
       - role
       - direction
@@ -49,7 +54,8 @@ Happy learning 😉
       - Mapping guide
         - Entity -> [table](https://en.wikipedia.org/wiki/Table_(database))
           - primary key -> [primary key](https://en.wikipedia.org/wiki/Primary_key)
-          - attributes -> columns along with its data type
+          - **stored** attributes -> columns along with its data type
+          - **calculated** attributes -> are computed during the runtime of the developed software later
         - Relationship 
           - 1 : m -> [foreign key](https://en.wikipedia.org/wiki/Foreign_key) from the many side that refers to the primary key of the one side.
           - m : n -> make a bridge table that have [foreign key](https://en.wikipedia.org/wiki/Foreign_key)s that refer to the primary keys of the contributor entities in the many-to-many relationship. Note that you have to create a primary key for that bridge table as well.
