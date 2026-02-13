@@ -37,10 +37,14 @@ Happy learning 😉
       - [primary key](https://en.wikipedia.org/wiki/Primary_key)
         - represented by an oval that contains an underlined text
       - attributes
-        - stored (as date of birth)
-          - represented by an oval
-        - calculated (as current age that is based on the stored date of birth)
-          - represented by a dashed oval
+        - stored 
+          - simple (represented by an oval)
+            - as date of birth
+          - composite (represented by an oval that has other connected smaller ovals which represent the sub-parts)
+            - can be subdivided into smaller, simpler sub-parts. 
+              - for example, address splits into street, city, and zip-code.
+        - calculated (represented by a dashed oval) 
+          - as current age that is based on the stored date of birth
     - Relationship
       - role
       - direction
