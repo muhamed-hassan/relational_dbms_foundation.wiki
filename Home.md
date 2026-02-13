@@ -1,5 +1,7 @@
 ![relative_0c940001316559bded819cdbb02ad674dbdeb3057aa001c3c11d7b294a4d308c-e1642520737713](https://user-images.githubusercontent.com/17825804/219598520-d507d4f8-671b-488b-b762-436089cc069f.png)
 
+![ERD notations](https://github.com/user-attachments/assets/9dfde01f-2804-4f17-bd12-9ecedba4ff2b)
+
 ![6662d9221c88ab88133bad62_Basic SQL Commands](https://github.com/user-attachments/assets/63c88fa2-0581-48ed-bb21-adf1e941b2e7)
 
 ***
