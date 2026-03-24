@@ -33,7 +33,7 @@ Happy learning 😉
 
 * Lesson 2
   - [ERD](https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model)
-    - Entity
+    - Entity (is a noun in a singular form)
       - [primary key](https://en.wikipedia.org/wiki/Primary_key)
         - represented by an oval that contains an underlined text
       - attributes
