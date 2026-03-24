@@ -2,9 +2,9 @@
 
 # Design process in action:
 
-ERD => Schema => DDL (SQL Scripts AKA the database skeleton that will hold data later)
+ERD => Schema => DDL (Database skeleton that will hold data later in a SQL script form)
 
-### Actions on the data AKA WRITE / READ:
+# Actions on the data ( WRITE / READ ):
 
 **DML as:**
 
