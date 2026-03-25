@@ -2,7 +2,7 @@
 
 # Design process in action:
 
-ERD => Schema => DDL (Database skeleton that will hold data later in a SQL script form)
+ERD => Schema => Data definition script AND Initialization of system settings script
 
 # Actions on the data ( WRITE / READ ):
 
