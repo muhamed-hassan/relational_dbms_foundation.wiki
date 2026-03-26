@@ -98,5 +98,9 @@ Happy learning 😉
              ```
   - What is the [analytics](https://en.wikipedia.org/wiki/Analytics)?
 
+* Full example
+
+***
+
 ![R1180068-1024x768](https://github.com/user-attachments/assets/24a3ce66-f4d8-4222-8e83-83151ad5ee86)
 
