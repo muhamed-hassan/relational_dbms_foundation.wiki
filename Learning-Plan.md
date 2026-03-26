@@ -98,7 +98,7 @@ Happy learning 😉
              ```
   - What is the [analytics](https://en.wikipedia.org/wiki/Analytics)?
 
-* Full example
+* [Full example](https://github.com/muhamed-hassan/relational_dbms_foundation/wiki/Full-example)
 
 ***
 
