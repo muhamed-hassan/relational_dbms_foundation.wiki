@@ -1,6 +1,6 @@
 ![2019-10-23-image-3-webp](https://github.com/user-attachments/assets/7c7b0131-ac61-4521-8494-6743b2ed83d3)
 
-# Design process in action:
+# Data design process in action:
 
 Business requirements => ERD => Schema => Data definition script AND Initialization of system settings script
 
