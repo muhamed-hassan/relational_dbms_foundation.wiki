@@ -2,7 +2,7 @@
 
 # Design process in action:
 
-ERD => Schema => Data definition script AND Initialization of system settings script
+Business requirements => ERD => Schema => Data definition script AND Initialization of system settings script
 
 # Actions on the data ( WRITE / READ ):
 
