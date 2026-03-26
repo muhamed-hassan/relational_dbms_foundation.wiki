@@ -1,19 +1,24 @@
 ![2019-10-23-image-3-webp](https://github.com/user-attachments/assets/7c7b0131-ac61-4521-8494-6743b2ed83d3)
 
-# Work process in action:
+***
 
-Business requirements => ERD => Schema => Data definition script AND Initialization of system settings script
+![Work process](https://github.com/user-attachments/assets/5f5f141e-955c-4b23-8546-94954892e11b)
+
+***
 
 # Actions on the data ( WRITE / READ ):
 
-**DML as:**
+### WRITE: 
 
-* WRITE: 
-  - insert
-  - update
-  - delete
-* READ
-  - select
+  * insert,
+
+  * update,
+
+  * delete
+
+### READ:
+
+  * select
 
 ***
 
