@@ -1,5 +1,3 @@
-![relative_0c940001316559bded819cdbb02ad674dbdeb3057aa001c3c11d7b294a4d308c-e1642520737713](https://user-images.githubusercontent.com/17825804/219598520-d507d4f8-671b-488b-b762-436089cc069f.png)
-
 ![ERD notations](https://github.com/user-attachments/assets/3189b4ac-abb1-4709-9a2d-67b6f5d92a26)
 
 ![soict2022-44-fig1](https://github.com/user-attachments/assets/9bb923d8-ebea-46b2-b3fe-47aacc8b356c)
