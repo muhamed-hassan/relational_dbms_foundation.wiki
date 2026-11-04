@@ -6,6 +6,7 @@ Bank xyz is responsible of managing the bank accounts of its customers.
 
 * Open a bank account.
   - a bank account shall be opened with the local currency and only one shall be opened.
+  - a bank account is opened with an initial balance of 1,000 £.
 
 * Issue a bank card.
   - a card can be issued n times.
@@ -14,7 +15,7 @@ Bank xyz is responsible of managing the bank accounts of its customers.
   - the transactions are limited to the bank itself.
   - available transactions:
     - a customer can deposit cash into a beneficiary account.
-    - a customer can withdraw cash from a bank account based on an authorization from the account holder.
+    - a customer can withdraw cash from his/her bank account.
     - a customer can transfer an amount from his/her account to another account.
 
 * Ask for a loan.
@@ -22,7 +23,7 @@ Bank xyz is responsible of managing the bank accounts of its customers.
 
 ### So, the bank would like to keep track of:
 
-* customer information like name, national id, date of birth, mobile, mailing address, email, balance and account number.
+* customer information like name, national id, date of birth, mobile, mailing address, email, balance account number and join date.
 
 * bank card information like type of issued bank card, the customer that issued that bank card and date of issuance.
   - available types: {Debit Card, Credit Card, Prepaid Card, Virtual Card}.
@@ -37,9 +38,9 @@ Bank xyz is responsible of managing the bank accounts of its customers.
       - decreases the balance of the account holder by the withdrawn amount.
       - amount of transaction, account holder number and transaction date. 
     - transfer
-      - decreases the balance of the transferer by the transferred amount.
+      - decreases the balance of the transferrer by the transferred amount.
       - increases the balance of the transferee by the transferred amount.
-      - amount of transaction, transferer account number, beneficiary account number and transaction date.
+      - amount of transaction, transferrer account number, beneficiary account number and transaction date.
 
 * loan information like amount, loan type, the customer that asked for that loan and borrowing date.
   - available types: {Personal, Mortgage, Student, Payday, Car}.
@@ -48,13 +49,13 @@ Bank xyz is responsible of managing the bank accounts of its customers.
 
 # Converting business requirements into ERD model :
 
-![ERD](https://github.com/user-attachments/assets/84cdc10e-9080-433b-97ff-eedd9ce5fc1f)
+![ERD](https://github.com/user-attachments/assets/efe21536-884b-4436-8a4a-86e80bc5b3e3)
 
 ***
 
 # ERD mapping to schema:
 
-![ERD mapping to schema](https://github.com/user-attachments/assets/eb06a186-9edb-4462-853b-b6e0f11d2813)
+![ERD mapping to schema](https://github.com/user-attachments/assets/c0742b86-442d-4c60-8a32-b8b57e3d7231)
 
 ***
 
@@ -108,6 +109,7 @@ CREATE TABLE `customer` (
   `mailing_address` VARCHAR(500) NOT NULL,
   `account_number` CHAR(8) NOT NULL,
   `balance` FLOAT UNSIGNED NOT NULL,
+  `joined_on` DATE NOT NULL,
   PRIMARY KEY (`id`),
   UNIQUE KEY `national_id_UQ` (`national_id`),
   UNIQUE KEY `mobile_UQ` (`mobile`),
@@ -115,14 +117,17 @@ CREATE TABLE `customer` (
   UNIQUE KEY `account_number_UQ` (`account_number`)
 );
 
-CREATE TABLE `transaction` (
-  `id` INT UNSIGNED NOT NULL AUTO_INCREMENT,
-  `customer_id` INT UNSIGNED NOT NULL,
-  `bank_transaction_type_id` INT UNSIGNED NOT NULL,
+CREATE TABLE `initiated_transaction` (
+  `id` INT UNSIGNED NOT NULL AUTO_INCREMENT,  
   `amount` FLOAT UNSIGNED NOT NULL,
   `occurred_on` DATE NOT NULL,
+  `initiator_id` INT UNSIGNED NOT NULL,
+  `beneficiary_id` INT UNSIGNED NOT NULL,
+  `bank_transaction_type_id` INT UNSIGNED NOT NULL,
+  `notes` VARCHAR(1000) NOT NULL,
   PRIMARY KEY (`id`),
-  FOREIGN KEY (`customer_id`) REFERENCES `customer` (`id`),
+  FOREIGN KEY (`initiator_id`) REFERENCES `customer` (`id`),
+  FOREIGN KEY (`beneficiary_id`) REFERENCES `customer` (`id`),
   FOREIGN KEY (`bank_transaction_type_id`) REFERENCES `bank_transaction` (`id`)
 );
 
@@ -155,9 +160,6 @@ CREATE TABLE `borrowed_loan` (
 ```
 INSERT INTO `iban_configuration` (`country_code`, `check_digits`, `bank_code`, `sort_code`) 
     VALUES ('GB', '29', 'NWBK', '601613');
-
-UPDATE `customer`
-    SET `balance` = 15000;
 
 INSERT INTO `bank_card` (`type`) VALUES ('Debit card');
 INSERT INTO `bank_card` (`type`) VALUES ('Credit card');
