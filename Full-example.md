@@ -14,7 +14,7 @@ Bank xyz is responsible of managing the bank accounts of its customers.
 * Do a transaction.
   - the transactions are limited to the bank itself.
   - available transactions:
-    - a customer can deposit cash into a beneficiary account.
+    - a customer can deposit cash into a beneficiary account which can be himself/herself or another person.
     - a customer can withdraw cash from his/her bank account.
     - a customer can transfer an amount from his/her account to another account.
 
