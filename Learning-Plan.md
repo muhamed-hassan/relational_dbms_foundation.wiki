@@ -50,6 +50,10 @@ Happy learning 😉
               - for example, address splits into street, city, and zip-code.
         - calculated (represented by a dashed oval) 
           - as current age that is based on the stored date of birth
+    - Constraints
+      - UNIQUE
+      - NOT NULL | NULL
+      - DEFAULT
     - Relationship
       - role
       - direction
