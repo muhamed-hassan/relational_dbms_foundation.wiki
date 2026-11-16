@@ -49,13 +49,13 @@ Bank xyz is responsible of managing the bank accounts of its customers.
 
 # Converting business requirements into ERD model :
 
-![ERD](https://github.com/user-attachments/assets/efe21536-884b-4436-8a4a-86e80bc5b3e3)
+![ERD](https://github.com/user-attachments/assets/7c496629-87d0-4b47-9aa2-847288e42359)
 
 ***
 
 # ERD mapping to schema:
 
-![ERD mapping to schema](https://github.com/user-attachments/assets/c0742b86-442d-4c60-8a32-b8b57e3d7231)
+TODO
 
 ***
 
