@@ -55,7 +55,7 @@ Bank xyz is responsible of managing the bank accounts of its customers.
 
 # ERD mapping to schema:
 
-TODO
+![ERD mapping to schema](https://github.com/user-attachments/assets/9c5b1a35-c633-4b8f-8683-aaa8a299435f)
 
 ***
 
