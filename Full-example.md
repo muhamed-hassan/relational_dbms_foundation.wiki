@@ -167,6 +167,7 @@ CREATE TABLE `validation_rule` (
   `id` INT UNSIGNED NOT NULL AUTO_INCREMENT,
   `field_name` VARCHAR(100) NOT NULL,
   `validation_message` VARCHAR(5000) NOT NULL,
+  `validator_name` VARCHAR(100) NOT NULL,
   PRIMARY KEY (`id`),
   UNIQUE KEY (`field_name`)
 );
@@ -205,32 +206,32 @@ INSERT INTO `bank_transaction` (`type`) VALUES ('Deposit');
 INSERT INTO `bank_transaction` (`type`) VALUES ('Withdrawal');
 INSERT INTO `bank_transaction` (`type`) VALUES ('Transfer');
 
-INSERT INTO `validation_rule` (`field_name`, `validation_message`) 
-    VALUES ('name', 'Name contains invalid characters which shall contain letters with minimum of 5 characters and maximum of 250 characters.'); -- INSERTED
-INSERT INTO `validation_rule` (`field_name`, `validation_message`) 
-    VALUES ('nationalId', 'National ID contains invalid characters which shall contain 14 digits only.');
-INSERT INTO `validation_rule` (`field_name`, `validation_message`) 
-    VALUES ('dateOfBirth', 'Date of birth contains invalid characters which shall be in the form of yyyy-MM-dd.');
-INSERT INTO `validation_rule` (`field_name`, `validation_message`) 
-    VALUES ('mobile', 'Mobile contains invalid characters which shall be in the form of 07123456789.');
-INSERT INTO `validation_rule` (`field_name`, `validation_message`) 
-    VALUES ('email', 'Email format is invalid.');
-INSERT INTO `validation_rule` (`field_name`, `validation_message`) 
-    VALUES ('mailingAddress', 'Mailing address contains invalid characters which shall contain alphanumeric characters with minimum of 15 characters and maximum of 500 characters.');
-INSERT INTO `validation_rule` (`field_name`, `validation_message`) 
-    VALUES ('beneficiaryAccountNumber', 'Beneficiary account number contains invalid characters which shall consist of 8 digits.');
-INSERT INTO `validation_rule` (`field_name`, `validation_message`) 
-    VALUES ('notes', 'Notes contains invalid characters which shall contain alphanumeric characters with minimum of 50 characters and maximum of 1000 characters.');
-INSERT INTO `validation_rule` (`field_name`, `validation_message`) 
-    VALUES ('balance', 'Initial balance should be 1,000.0 £');
-INSERT INTO `validation_rule` (`field_name`, `validation_message`) 
-    VALUES ('dateOfIssuance', 'Date of issuance contains invalid characters which shall be in the form of yyyy-MM-dd.');
-INSERT INTO `validation_rule` (`field_name`, `validation_message`) 
-    VALUES ('amount', 'Amount should be a positive value.');
-INSERT INTO `validation_rule` (`field_name`, `validation_message`) 
-    VALUES ('borrowingDate', 'Borrowing date contains invalid characters which shall be in the form of yyyy-MM-dd.');
-INSERT INTO `validation_rule` (`field_name`, `validation_message`) 
-    VALUES ('occurredOn', 'Date of occurred-on contains invalid characters which shall be in the form of yyyy-MM-dd.');
+INSERT INTO `validation_rule` (`field_name`, `validation_message`, `validator_name`) 
+    VALUES ('name', 'Name contains invalid characters which shall contain letters with minimum of 5 characters and maximum of 250 characters.', 'CustomerValidator');
+INSERT INTO `validation_rule` (`field_name`, `validation_message`, `validator_name`) 
+    VALUES ('nationalId', 'National ID contains invalid characters which shall contain 14 digits only.', 'CustomerValidator');
+INSERT INTO `validation_rule` (`field_name`, `validation_message`, `validator_name`) 
+    VALUES ('dateOfBirth', 'Date of birth contains invalid characters which shall be in the form of yyyy-MM-dd.', 'CustomerValidator');
+INSERT INTO `validation_rule` (`field_name`, `validation_message`, `validator_name`) 
+    VALUES ('mobile', 'Mobile contains invalid characters which shall be in the form of 07123456789.', 'CustomerValidator');
+INSERT INTO `validation_rule` (`field_name`, `validation_message`, `validator_name`) 
+    VALUES ('email', 'Email format is invalid.', 'CustomerValidator');
+INSERT INTO `validation_rule` (`field_name`, `validation_message`, `validator_name`) 
+    VALUES ('mailingAddress', 'Mailing address contains invalid characters which shall contain alphanumeric characters with minimum of 15 characters and maximum of 500 characters.', 'CustomerValidator');
+INSERT INTO `validation_rule` (`field_name`, `validation_message`, `validator_name`) 
+    VALUES ('beneficiaryAccountNumber', 'Beneficiary account number contains invalid characters which shall consist of 8 digits.', 'CustomerValidator');
+INSERT INTO `validation_rule` (`field_name`, `validation_message`, `validator_name`) 
+    VALUES ('notes', 'Notes contains invalid characters which shall contain alphanumeric characters with minimum of 50 characters and maximum of 1000 characters.', 'CustomerValidator');
+INSERT INTO `validation_rule` (`field_name`, `validation_message`, `validator_name`) 
+    VALUES ('balance', 'Initial balance should be 1,000.0 £', 'CustomerValidator');
+INSERT INTO `validation_rule` (`field_name`, `validation_message`, `validator_name`) 
+    VALUES ('dateOfIssuance', 'Date of issuance contains invalid characters which shall be in the form of yyyy-MM-dd.', 'CustomerValidator');
+INSERT INTO `validation_rule` (`field_name`, `validation_message`, `validator_name`) 
+    VALUES ('amount', 'Amount should be a positive value.', 'CustomerValidator');
+INSERT INTO `validation_rule` (`field_name`, `validation_message`, `validator_name`) 
+    VALUES ('borrowingDate', 'Borrowing date contains invalid characters which shall be in the form of yyyy-MM-dd.', 'CustomerValidator');
+INSERT INTO `validation_rule` (`field_name`, `validation_message`, `validator_name`) 
+    VALUES ('occurredOn', 'Date of occurred-on contains invalid characters which shall be in the form of yyyy-MM-dd.', 'CustomerValidator');
 
 INSERT INTO `textual_validation_rule` (`textual_validation_rule_id`, `required_message`, `validation_regex_pattern`) 
     VALUES ( (SELECT `ID` FROM `validation_rule` WHERE `field_name` = 'name'), 'Name is required.', '[a-zA-Z\\ ]{5,250}');
