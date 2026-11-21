@@ -49,13 +49,13 @@ Bank xyz is responsible of managing the bank accounts of its customers.
 
 # Converting business requirements into ERD model :
 
-![ERD](https://github.com/user-attachments/assets/0edeaa46-083c-48fe-af69-ac9e31ccd812)
+![ERD](https://github.com/user-attachments/assets/969e592d-cf03-46ad-9dac-4689ccb31c75)
 
 ***
 
 # ERD mapping to schema:
 
-![ERD mapping to schema](https://github.com/user-attachments/assets/e68b8d55-b42f-4043-b1a6-9d1c0b4e0074)
+![ERD mapping to schema](https://github.com/user-attachments/assets/f9f57389-8787-4308-add6-4c41c38cfc9b)
 
 ***
 
@@ -189,6 +189,8 @@ CREATE TABLE `textual_validation_rule` (
 
 CREATE TABLE `numeric_validation_rule` (
   `numeric_validation_rule_id` INT UNSIGNED NOT NULL,  
+  `validation_comparison_operator` VARCHAR(2) NOT NULL,
+  `validation_threshold_value` FLOAT UNSIGNED NOT NULL,
   FOREIGN KEY (`numeric_validation_rule_id`) REFERENCES `validation_rule` (`id`)
 );
 ```
@@ -196,81 +198,81 @@ CREATE TABLE `numeric_validation_rule` (
 # Initialization of system settings script:
 
 ```
-INSERT INTO `iban_configuration` (`country_code`, `check_digits`, `bank_code`, `sort_code`) 
-    VALUES ('GB', '29', 'NWBK', '601613');
+INSERT INTO `iban_configuration` ( `country_code`, `check_digits`, `bank_code`, `sort_code` ) 
+    VALUES ( 'GB', '29', 'NWBK', '601613' );
 
-INSERT INTO `bank_card` (`type`) VALUES ('Debit card');
-INSERT INTO `bank_card` (`type`) VALUES ('Credit card');
-INSERT INTO `bank_card` (`type`) VALUES ('Prepaid card');
-INSERT INTO `bank_card` (`type`) VALUES ('Virtual card');
+INSERT INTO `bank_card` ( `type` ) VALUES ( 'Debit card' );
+INSERT INTO `bank_card` ( `type` ) VALUES ( 'Credit card' );
+INSERT INTO `bank_card` ( `type` ) VALUES ( 'Prepaid card' );
+INSERT INTO `bank_card` ( `type` ) VALUES ( 'Virtual card' );
 
-INSERT INTO `loan` (`type`) VALUES ('Personal');
-INSERT INTO `loan` (`type`) VALUES ('Mortgage');
-INSERT INTO `loan` (`type`) VALUES ('Student');
-INSERT INTO `loan` (`type`) VALUES ('Payday');
-INSERT INTO `loan` (`type`) VALUES ('Car');
+INSERT INTO `loan` ( `type` ) VALUES ( 'Personal' );
+INSERT INTO `loan` ( `type` ) VALUES ( 'Mortgage' );
+INSERT INTO `loan` ( `type` ) VALUES ( 'Student' );
+INSERT INTO `loan` ( `type` ) VALUES ( 'Payday' );
+INSERT INTO `loan` ( `type` ) VALUES ( 'Car' );
 
-INSERT INTO `bank_transaction` (`type`) VALUES ('Deposit');
-INSERT INTO `bank_transaction` (`type`) VALUES ('Withdrawal');
-INSERT INTO `bank_transaction` (`type`) VALUES ('Transfer');
+INSERT INTO `bank_transaction` ( `type` ) VALUES ( 'Deposit' );
+INSERT INTO `bank_transaction` ( `type` ) VALUES ( 'Withdrawal' );
+INSERT INTO `bank_transaction` ( `type` ) VALUES ( 'Transfer' );
 
-INSERT INTO `validator` (`name`) VALUES ('CustomerValidator');
+INSERT INTO `validator` ( `name` ) VALUES ( 'CustomerValidator' );
 
-INSERT INTO `validation_rule` (`field_name`, `validation_message`, `validator_id`) 
-    VALUES ('name', 'Name contains invalid characters which shall contain letters with minimum of 5 characters and maximum of 250 characters.', (SELECT `id` FROM `validator` WHERE `name` = 'CustomerValidator'));
-INSERT INTO `validation_rule` (`field_name`, `validation_message`, `validator_id`) 
-    VALUES ('nationalId', 'National ID contains invalid characters which shall contain 14 digits only.', (SELECT `id` FROM `validator` WHERE `name` = 'CustomerValidator'));
-INSERT INTO `validation_rule` (`field_name`, `validation_message`, `validator_id`) 
-    VALUES ('mobile', 'Mobile contains invalid characters which shall be in the form of 07123456789.', (SELECT `id` FROM `validator` WHERE `name` = 'CustomerValidator'));
-INSERT INTO `validation_rule` (`field_name`, `validation_message`, `validator_id`) 
-    VALUES ('email', 'Email format is invalid.', (SELECT `id` FROM `validator` WHERE `name` = 'CustomerValidator'));
-INSERT INTO `validation_rule` (`field_name`, `validation_message`, `validator_id`) 
-    VALUES ('mailingAddress', 'Mailing address contains invalid characters which shall contain alphanumeric characters with minimum of 15 characters and maximum of 500 characters.', (SELECT `id` FROM `validator` WHERE `name` = 'CustomerValidator'));
-INSERT INTO `validation_rule` (`field_name`, `validation_message`, `validator_id`) 
-    VALUES ('dateOfBirth', 'Date of birth contains invalid characters which shall be in the form of yyyy-MM-dd.', (SELECT `id` FROM `validator` WHERE `name` = 'CustomerValidator'));    
-INSERT INTO `validation_rule` (`field_name`, `validation_message`, `validator_id`) 
-    VALUES ('balance', 'Initial balance should be 1,000.0 £', (SELECT `id` FROM `validator` WHERE `name` = 'CustomerValidator'));
-INSERT INTO `validation_rule` (`field_name`, `validation_message`, `validator_id`) 
-    VALUES ('joinedOn', 'Date of joining-on contains invalid characters which shall be in the form of yyyy-MM-dd.', (SELECT `id` FROM `validator` WHERE `name` = 'CustomerValidator'));        
-INSERT INTO `validation_rule` (`field_name`, `validation_message`, `validator_id`) 
-    VALUES ('beneficiaryAccountNumber', 'Beneficiary account number contains invalid characters which shall consist of 8 digits.', (SELECT `id` FROM `validator` WHERE `name` = 'CustomerValidator'));
-INSERT INTO `validation_rule` (`field_name`, `validation_message`, `validator_id`) 
-    VALUES ('notes', 'Notes contains invalid characters which shall contain alphanumeric characters with minimum of 50 characters and maximum of 1000 characters.', (SELECT `id` FROM `validator` WHERE `name` = 'CustomerValidator'));
-INSERT INTO `validation_rule` (`field_name`, `validation_message`, `validator_id`) 
-    VALUES ('dateOfIssuance', 'Date of issuance contains invalid characters which shall be in the form of yyyy-MM-dd.', (SELECT `id` FROM `validator` WHERE `name` = 'CustomerValidator'));
-INSERT INTO `validation_rule` (`field_name`, `validation_message`, `validator_id`) 
-    VALUES ('amount', 'Amount should be a positive value.', (SELECT `id` FROM `validator` WHERE `name` = 'CustomerValidator'));
-INSERT INTO `validation_rule` (`field_name`, `validation_message`, `validator_id`) 
-    VALUES ('borrowingDate', 'Borrowing date contains invalid characters which shall be in the form of yyyy-MM-dd.', (SELECT `id` FROM `validator` WHERE `name` = 'CustomerValidator'));
-INSERT INTO `validation_rule` (`field_name`, `validation_message`, `validator_id`) 
-    VALUES ('occurredOn', 'Date of occurred-on contains invalid characters which shall be in the form of yyyy-MM-dd.', (SELECT `id` FROM `validator` WHERE `name` = 'CustomerValidator'));
+INSERT INTO `validation_rule` ( `field_name`, `validation_message`, `validator_id` ) 
+    VALUES ( 'name', 'Name contains invalid characters which shall contain letters with minimum of 5 characters and maximum of 250 characters.', (SELECT `id` FROM `validator` WHERE `name` = 'CustomerValidator') );
+INSERT INTO `validation_rule` ( `field_name`, `validation_message`, `validator_id` ) 
+    VALUES ( 'nationalId', 'National ID contains invalid characters which shall contain 14 digits only.', (SELECT `id` FROM `validator` WHERE `name` = 'CustomerValidator') );
+INSERT INTO `validation_rule` ( `field_name`, `validation_message`, `validator_id` ) 
+    VALUES ( 'mobile', 'Mobile contains invalid characters which shall be in the form of 07123456789.', (SELECT `id` FROM `validator` WHERE `name` = 'CustomerValidator') );
+INSERT INTO `validation_rule` ( `field_name`, `validation_message`, `validator_id` ) 
+    VALUES ( 'email', 'Email format is invalid.', (SELECT `id` FROM `validator` WHERE `name` = 'CustomerValidator') );
+INSERT INTO `validation_rule` ( `field_name`, `validation_message`, `validator_id` ) 
+    VALUES ( 'mailingAddress', 'Mailing address contains invalid characters which shall contain alphanumeric characters with minimum of 15 characters and maximum of 500 characters.', (SELECT `id` FROM `validator` WHERE `name` = 'CustomerValidator') );
+INSERT INTO `validation_rule` ( `field_name`, `validation_message`, `validator_id` ) 
+    VALUES ( 'dateOfBirth', 'Date of birth contains invalid characters which shall be in the form of yyyy-MM-dd.', (SELECT `id` FROM `validator` WHERE `name` = 'CustomerValidator') );    
+INSERT INTO `validation_rule` ( `field_name`, `validation_message`, `validator_id` ) 
+    VALUES ( 'balance', 'Initial balance should be 1,000.0 £', (SELECT `id` FROM `validator` WHERE `name` = 'CustomerValidator') );
+INSERT INTO `validation_rule` ( `field_name`, `validation_message`, `validator_id` ) 
+    VALUES ( 'joinedOn', 'Date of joining-on contains invalid characters which shall be in the form of yyyy-MM-dd.', (SELECT `id` FROM `validator` WHERE `name` = 'CustomerValidator') );        
+INSERT INTO `validation_rule` ( `field_name`, `validation_message`, `validator_id` ) 
+    VALUES ( 'beneficiaryAccountNumber', 'Beneficiary account number contains invalid characters which shall consist of 8 digits.', (SELECT `id` FROM `validator` WHERE `name` = 'CustomerValidator') );
+INSERT INTO `validation_rule` ( `field_name`, `validation_message`, `validator_id` ) 
+    VALUES ( 'notes', 'Notes contains invalid characters which shall contain alphanumeric characters with minimum of 50 characters and maximum of 1000 characters.', (SELECT `id` FROM `validator` WHERE `name` = 'CustomerValidator') );
+INSERT INTO `validation_rule` ( `field_name`, `validation_message`, `validator_id` ) 
+    VALUES ( 'dateOfIssuance', 'Date of issuance contains invalid characters which shall be in the form of yyyy-MM-dd.', (SELECT `id` FROM `validator` WHERE `name` = 'CustomerValidator') );
+INSERT INTO `validation_rule` ( `field_name`, `validation_message`, `validator_id` ) 
+    VALUES ( 'amount', 'Amount should be a positive value.', (SELECT `id` FROM `validator` WHERE `name` = 'CustomerValidator') );
+INSERT INTO `validation_rule` ( `field_name`, `validation_message`, `validator_id` ) 
+    VALUES ( 'borrowingDate', 'Borrowing date contains invalid characters which shall be in the form of yyyy-MM-dd.', (SELECT `id` FROM `validator` WHERE `name` = 'CustomerValidator') );
+INSERT INTO `validation_rule` ( `field_name`, `validation_message`, `validator_id` ) 
+    VALUES ( 'occurredOn', 'Date of occurred-on contains invalid characters which shall be in the form of yyyy-MM-dd.', (SELECT `id` FROM `validator` WHERE `name` = 'CustomerValidator') );
 
-INSERT INTO `textual_validation_rule` (`textual_validation_rule_id`, `required_message`, `validation_regex_pattern`) 
-    VALUES ( (SELECT `id` FROM `validation_rule` WHERE `field_name` = 'name'), 'Name is required.', '[a-zA-Z\\ ]{5,250}');
-INSERT INTO `textual_validation_rule` (`textual_validation_rule_id`, `required_message`, `validation_regex_pattern`) 
-    VALUES ( (SELECT `id` FROM `validation_rule` WHERE `field_name` = 'nationalId'), 'National ID is required.', '[0-9]{14}');            
-INSERT INTO `textual_validation_rule` (`textual_validation_rule_id`, `required_message`, `validation_regex_pattern`) 
-    VALUES ( (SELECT `id` FROM `validation_rule` WHERE `field_name` = 'mobile'), 'Mobile is required.', '(07)[0-9]{9}');
-INSERT INTO `textual_validation_rule` (`textual_validation_rule_id`, `required_message`, `validation_regex_pattern`) 
-    VALUES ( (SELECT `id` FROM `validation_rule` WHERE `field_name` = 'email'), 'Email is required.', '[a-zA-Z0-9_\\.]+(\\@)[a-zA-Z0-9]+(\\.)[a-zA-Z]+');  
-INSERT INTO `textual_validation_rule` (`textual_validation_rule_id`, `required_message`, `validation_regex_pattern`) 
-    VALUES ( (SELECT `id` FROM `validation_rule` WHERE `field_name` = 'mailingAddress'), 'Mailing address is required.', '[a-zA-Z0-9-,\\ ]{15,500}');   
-INSERT INTO `textual_validation_rule` (`textual_validation_rule_id`, `required_message`, `validation_regex_pattern`) 
-    VALUES ( (SELECT `id` FROM `validation_rule` WHERE `field_name` = 'dateOfBirth'), 'Date of birth is required.', '((19[7-9][0-9])|(2[0-9][0-9][0-9]))-(0[1-9]|1[0-2])-(0[1-9]|([1-2][0-9])|3[0-1])');
-INSERT INTO `numeric_validation_rule` (`numeric_validation_rule_id`) 
-    VALUES ( (SELECT `id` FROM `validation_rule` WHERE `field_name` = 'balance') );     
-INSERT INTO `textual_validation_rule` (`textual_validation_rule_id`, `required_message`, `validation_regex_pattern`) 
-    VALUES ( (SELECT `id` FROM `validation_rule` WHERE `field_name` = 'joinedOn'), 'Date of joining-on is required.', '(2[0-9][0-9][0-9])-(0[1-9]|1[0-2])-(0[1-9]|([1-2][0-9])|3[0-1])');
-INSERT INTO `textual_validation_rule` (`textual_validation_rule_id`, `required_message`, `validation_regex_pattern`) 
-    VALUES ( (SELECT `id` FROM `validation_rule` WHERE `field_name` = 'beneficiaryAccountNumber'), 'Beneficiary account number is required.', '[1-9]{1}[0-9]{7}');
-INSERT INTO `textual_validation_rule` (`textual_validation_rule_id`, `required_message`, `validation_regex_pattern`) 
-    VALUES ( (SELECT `id` FROM `validation_rule` WHERE `field_name` = 'notes'), 'Notes is required.', '[a-zA-Z0-9-,\\ ]{50,1000}');
-INSERT INTO `textual_validation_rule` (`textual_validation_rule_id`, `required_message`, `validation_regex_pattern`) 
-    VALUES ( (SELECT `id` FROM `validation_rule` WHERE `field_name` = 'dateOfIssuance'), 'Date of issuance is required.', '(2[0-9][0-9][0-9])-(0[1-9]|1[0-2])-(0[1-9]|([1-2][0-9])|3[0-1])');
-INSERT INTO `numeric_validation_rule` (`numeric_validation_rule_id`) 
-    VALUES ( (SELECT `id` FROM `validation_rule` WHERE `field_name` = 'amount') );
-INSERT INTO `textual_validation_rule` (`textual_validation_rule_id`, `required_message`, `validation_regex_pattern`) 
-    VALUES ( (SELECT `id` FROM `validation_rule` WHERE `field_name` = 'borrowingDate'), 'Borrowing date is required.', '(2[0-9][0-9][0-9])-(0[1-9]|1[0-2])-(0[1-9]|([1-2][0-9])|3[0-1])');
-INSERT INTO `textual_validation_rule` (`textual_validation_rule_id`, `required_message`, `validation_regex_pattern`) 
-    VALUES ( (SELECT `id` FROM `validation_rule` WHERE `field_name` = 'occurredOn'), 'Occurred-on date is required.', '(2[0-9][0-9][0-9])-(0[1-9]|1[0-2])-(0[1-9]|([1-2][0-9])|3[0-1])');    
+INSERT INTO `textual_validation_rule` ( `textual_validation_rule_id`, `required_message`, `validation_regex_pattern` ) 
+    VALUES ( (SELECT `id` FROM `validation_rule` WHERE `field_name` = 'name' ), 'Name is required.', '[a-zA-Z\\ ]{5,250}' );
+INSERT INTO `textual_validation_rule` ( `textual_validation_rule_id`, `required_message`, `validation_regex_pattern` ) 
+    VALUES ( (SELECT `id` FROM `validation_rule` WHERE `field_name` = 'nationalId' ), 'National ID is required.', '[0-9]{14}' );            
+INSERT INTO `textual_validation_rule` ( `textual_validation_rule_id`, `required_message`, `validation_regex_pattern` ) 
+    VALUES ( (SELECT `id` FROM `validation_rule` WHERE `field_name` = 'mobile' ), 'Mobile is required.', '(07)[0-9]{9}' );
+INSERT INTO `textual_validation_rule` ( `textual_validation_rule_id`, `required_message`, `validation_regex_pattern` ) 
+    VALUES ( (SELECT `id` FROM `validation_rule` WHERE `field_name` = 'email' ), 'Email is required.', '[a-zA-Z0-9_\\.]+(\\@)[a-zA-Z0-9]+(\\.)[a-zA-Z]+' );  
+INSERT INTO `textual_validation_rule` ( `textual_validation_rule_id`, `required_message`, `validation_regex_pattern` ) 
+    VALUES ( (SELECT `id` FROM `validation_rule` WHERE `field_name` = 'mailingAddress' ), 'Mailing address is required.', '[a-zA-Z0-9-,\\ ]{15,500}' );   
+INSERT INTO `textual_validation_rule` ( `textual_validation_rule_id`, `required_message`, `validation_regex_pattern` ) 
+    VALUES ( (SELECT `id` FROM `validation_rule` WHERE `field_name` = 'dateOfBirth' ), 'Date of birth is required.', '((19[7-9][0-9])|(2[0-9][0-9][0-9]))-(0[1-9]|1[0-2])-(0[1-9]|([1-2][0-9])|3[0-1])' );
+INSERT INTO `numeric_validation_rule` ( `numeric_validation_rule_id`, `validation_comparison_operator`, `validation_threshold_value` ) 
+    VALUES ( (SELECT `id` FROM `validation_rule` WHERE `field_name` = 'balance' ), '!=', 1000 );     
+INSERT INTO `textual_validation_rule` ( `textual_validation_rule_id`, `required_message`, `validation_regex_pattern` ) 
+    VALUES ( (SELECT `id` FROM `validation_rule` WHERE `field_name` = 'joinedOn' ), 'Date of joining-on is required.', '(2[0-9][0-9][0-9])-(0[1-9]|1[0-2])-(0[1-9]|([1-2][0-9])|3[0-1])' );
+INSERT INTO `textual_validation_rule` ( `textual_validation_rule_id`, `required_message`, `validation_regex_pattern` ) 
+    VALUES ( (SELECT `id` FROM `validation_rule` WHERE `field_name` = 'beneficiaryAccountNumber' ), 'Beneficiary account number is required.', '[1-9]{1}[0-9]{7}' );
+INSERT INTO `textual_validation_rule` ( `textual_validation_rule_id`, `required_message`, `validation_regex_pattern` ) 
+    VALUES ( (SELECT `id` FROM `validation_rule` WHERE `field_name` = 'notes' ), 'Notes is required.', '[a-zA-Z0-9-,\\ ]{50,1000}' );
+INSERT INTO `textual_validation_rule` ( `textual_validation_rule_id`, `required_message`, `validation_regex_pattern` ) 
+    VALUES ( (SELECT `id` FROM `validation_rule` WHERE `field_name` = 'dateOfIssuance' ), 'Date of issuance is required.', '(2[0-9][0-9][0-9])-(0[1-9]|1[0-2])-(0[1-9]|([1-2][0-9])|3[0-1])' );
+INSERT INTO `numeric_validation_rule` ( `numeric_validation_rule_id`, `validation_comparison_operator`, `validation_threshold_value` ) 
+    VALUES ( (SELECT `id` FROM `validation_rule` WHERE `field_name` = 'amount' ), '<=', 0 );
+INSERT INTO `textual_validation_rule` ( `textual_validation_rule_id`, `required_message`, `validation_regex_pattern` ) 
+    VALUES ( (SELECT `id` FROM `validation_rule` WHERE `field_name` = 'borrowingDate' ), 'Borrowing date is required.', '(2[0-9][0-9][0-9])-(0[1-9]|1[0-2])-(0[1-9]|([1-2][0-9])|3[0-1])' );
+INSERT INTO `textual_validation_rule` ( `textual_validation_rule_id`, `required_message`, `validation_regex_pattern` ) 
+    VALUES ( (SELECT `id` FROM `validation_rule` WHERE `field_name` = 'occurredOn' ), 'Occurred-on date is required.', '(2[0-9][0-9][0-9])-(0[1-9]|1[0-2])-(0[1-9]|([1-2][0-9])|3[0-1])' );     
 ```
