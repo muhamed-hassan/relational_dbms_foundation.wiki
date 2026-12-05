@@ -66,7 +66,7 @@ Open **MySQL Commandline**, then execute the below.
 ```
 CREATE SCHEMA `bank_xyz`;
 
-USE bank_xyz;
+USE `bank_xyz`;
 
 -- Example: 
 -- SOURCE D:/data_definition.sql 
