@@ -1,7 +1,5 @@
 ![ERD notations](https://github.com/user-attachments/assets/3189b4ac-abb1-4709-9a2d-67b6f5d92a26)
 
-![soict2022-44-fig1](https://github.com/user-attachments/assets/9bb923d8-ebea-46b2-b3fe-47aacc8b356c)
-
 ![relation+database](https://github.com/user-attachments/assets/a4668eaf-d8ad-4df4-8d73-ebba3f394781)
 
 ![6662d9221c88ab88133bad62_Basic SQL Commands](https://github.com/user-attachments/assets/63c88fa2-0581-48ed-bb21-adf1e941b2e7)
