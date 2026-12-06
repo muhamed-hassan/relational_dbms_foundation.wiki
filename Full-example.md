@@ -59,7 +59,7 @@ Bank xyz is responsible of managing the bank accounts of its customers.
 
 ***
 
-# Initialize the DB:
+# init_db.sql:
 
 Open **MySQL Commandline**, then execute the below.
 
@@ -77,7 +77,7 @@ SOURCE <PARTITION_NAME>:/<PATH_TO>/data_definition.sql
 SOURCE <PARTITION_NAME>:/<PATH_TO>/initialize_system_settings.sql
 ```
 
-# Data definition script:
+# data_definition.sql:
 
 ```
 CREATE TABLE `iban_configuration` (
@@ -195,7 +195,7 @@ CREATE TABLE `numeric_validation_rule` (
 );
 ```
 
-# Initialization of system settings script:
+# initialize_system_settings.sql:
 
 ```
 INSERT INTO `iban_configuration` ( `country_code`, `check_digits`, `bank_code`, `sort_code` ) 
