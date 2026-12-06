@@ -61,6 +61,7 @@ Happy learning 😉
         - 1 : m
         - m : n
   - [Normalization](https://en.wikipedia.org/wiki/Database_normalization)
+  - [EERD](https://en.wikipedia.org/wiki/Enhanced_entity%E2%80%93relationship_model)
 
 * Lesson 3
     - [ERD mapping to schema](https://en.wikipedia.org/wiki/Database_schema)
