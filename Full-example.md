@@ -163,11 +163,20 @@ CREATE TABLE `borrowed_loan` (
   FOREIGN KEY (`loan_type_id`) REFERENCES `loan` (`id`)
 );
 
+CREATE TABLE `web_service` (
+  `id` INT UNSIGNED NOT NULL AUTO_INCREMENT,
+  `name` VARCHAR(50) NOT NULL,
+  PRIMARY KEY (`id`),
+  UNIQUE KEY (`name`)
+);
+
 CREATE TABLE `validator` (
   `id` INT UNSIGNED NOT NULL AUTO_INCREMENT,
   `name` VARCHAR(100) NOT NULL,
+  `web_service_id` INT UNSIGNED NOT NULL,
   PRIMARY KEY (`id`),
-  UNIQUE KEY (`name`)
+  UNIQUE KEY (`name`, `web_service_id`),
+  FOREIGN KEY (`web_service_id`) REFERENCES `web_service` (`id`)
 );
 
 CREATE TABLE `validation_rule` (
@@ -216,7 +225,9 @@ INSERT INTO `bank_transaction` ( `type` ) VALUES ( 'Deposit' );
 INSERT INTO `bank_transaction` ( `type` ) VALUES ( 'Withdrawal' );
 INSERT INTO `bank_transaction` ( `type` ) VALUES ( 'Transfer' );
 
-INSERT INTO `validator` ( `name` ) VALUES ( 'CustomerValidator' );
+INSERT INTO `web_service` ( `name` ) VALUES ( 'ex01_restful_web-service' );
+
+INSERT INTO `validator` ( `name`, `web_service_id` ) VALUES ( 'CustomerValidator',  (SELECT `id` FROM `web_service` WHERE `name` = 'ex01_restful_web-service') );
 
 INSERT INTO `validation_rule` ( `field_name`, `validation_message`, `validator_id` ) 
     VALUES ( 'name', 'Name contains invalid characters which shall contain letters with minimum of 5 characters and maximum of 250 characters.', (SELECT `id` FROM `validator` WHERE `name` = 'CustomerValidator') );
